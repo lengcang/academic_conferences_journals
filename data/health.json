@@ -1,5 +1,5 @@
 {
-  "generated_at_bjt": "2026-12-30T17:21:05+08:00",
+  "generated_at_bjt": "2026-12-30T22:45:14+08:00",
   "sources": [
     {
       "source": "preset",
@@ -7,7 +7,63 @@
       "status": "ok",
       "count": 33,
       "message": "已加载 33 条预置精选条目",
-      "last_run_bjt": "2026-12-30T17:21:05+08:00"
+      "last_run_bjt": "2026-12-30T22:45:14+08:00"
+    },
+    {
+      "source": "ccfddl",
+      "label": "CCF-Deadlines (国际软工/测试会议)",
+      "status": "ok",
+      "count": 91,
+      "message": "成功拉取 91 条会议周期（跳过/失败 11 个文件）",
+      "last_run_bjt": "2026-12-30T22:45:16+08:00"
+    },
+    {
+      "source": "se-deadlines",
+      "label": "SE-Deadlines (软工/测试多轨道 & Journal-First)",
+      "status": "ok",
+      "count": 176,
+      "message": "成功拉取 176 条软工与测试轨道记录",
+      "last_run_bjt": "2026-12-30T22:45:24+08:00"
+    },
+    {
+      "source": "wikicfp",
+      "label": "WikiCFP (国际会议 & 期刊专刊 CFP)",
+      "status": "ok",
+      "count": 55,
+      "message": "成功解析 55 条 CFP（0 个分类拉取异常）",
+      "last_run_bjt": "2026-12-30T22:45:24+08:00"
+    },
+    {
+      "source": "journals_publisher",
+      "label": "国际顶刊官方专刊页 (TSE/TOSEM/JSS/IST/EMSE/STVR)",
+      "status": "ok",
+      "count": 0,
+      "message": "巡检 4/8 个出版商页，发现 0 个在征专刊（反爬/超时 4 个）",
+      "last_run_bjt": "2026-12-30T22:45:26+08:00"
+    },
+    {
+      "source": "domestic_cn",
+      "label": "国内会议与中文核心期刊 (ChinaSoft / 软件学报 / 计算机学报)",
+      "status": "ok",
+      "count": 0,
+      "message": "巡检 3/3 个国内站点，实时捕获 0 条征文（含预置名录兜底）",
+      "last_run_bjt": "2026-12-30T22:45:27+08:00"
+    },
+    {
+      "source": "industry_testing",
+      "label": "国内外软件测试大会 (TestingConferences / MTSC / QECon)",
+      "status": "ok",
+      "count": 4,
+      "message": "成功拉取 4 条软件测试行业大会记录",
+      "last_run_bjt": "2026-12-30T22:45:32+08:00"
+    },
+    {
+      "source": "researchr",
+      "label": "conf.researchr.org (顶会官网直抓校验)",
+      "status": "ok",
+      "count": 9,
+      "message": "核验 20 个 researchr 官网，成功解析 9 个",
+      "last_run_bjt": "2026-12-30T22:45:33+08:00"
     },
     {
       "source": "custom_url",
@@ -15,7 +71,7 @@
       "status": "ok",
       "count": 0,
       "message": "共处理 0 条自定义网址（自动识别成功 0 条，待人工确认 0 条）",
-      "last_run_bjt": "2026-12-30T17:21:05+08:00"
+      "last_run_bjt": "2026-12-30T22:45:46+08:00"
     }
   ]
 }

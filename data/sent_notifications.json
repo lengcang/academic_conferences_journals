@@ -1,4 +1,1225 @@
 {
-  "sent_keys": {},
-  "deadline_snapshots": {}
+  "sent_keys": {
+    "wikicfp-194120|full|7d|2027-01-03T19:59:59+08:00": "2026-12-30T22:45:14+08:00",
+    "wikicfp-192578|full|7d|2027-01-03T19:59:59+08:00": "2026-12-30T22:45:14+08:00",
+    "wikicfp-191359|full|7d|2027-01-04T19:59:59+08:00": "2026-12-30T22:45:14+08:00",
+    "wikicfp-194798|full|7d|2027-01-04T19:59:59+08:00": "2026-12-30T22:45:14+08:00",
+    "wikicfp-194152|full|7d|2027-01-04T19:59:59+08:00": "2026-12-30T22:45:14+08:00",
+    "icse-2027-research|full|7d|2027-01-06T19:59:59+08:00": "2026-12-30T22:45:14+08:00",
+    "issta-2027-research-track|abstract|30d|2027-01-09T19:59:59+08:00": "2026-12-30T22:45:14+08:00",
+    "issta-2027-research-track|full|30d|2027-01-12T19:59:00+08:00": "2026-12-30T22:45:14+08:00",
+    "ist-isa-2027-research-track|full|30d|2027-01-14T19:59:00+08:00": "2026-12-30T22:45:14+08:00",
+    "seams-jf-2027-research-track|full|30d|2027-01-16T19:59:00+08:00": "2026-12-30T22:45:14+08:00",
+    "techdebt-jf-2027-research-track|full|30d|2027-01-16T19:59:00+08:00": "2026-12-30T22:45:14+08:00",
+    "icpc-jf-2027-research-track|full|30d|2027-01-17T19:59:00+08:00": "2026-12-30T22:45:14+08:00",
+    "ease-2027-research-track|full|30d|2027-01-23T19:59:00+08:00": "2026-12-30T22:45:14+08:00",
+    "ease-rp-2027-research-track|full|30d|2027-01-23T19:59:00+08:00": "2026-12-30T22:45:14+08:00",
+    "techdebt-it-2027-research-track|full|30d|2027-01-23T19:59:00+08:00": "2026-12-30T22:45:14+08:00",
+    "fse-ip-2027-research-track|full|30d|2027-01-24T19:59:00+08:00": "2026-12-30T22:45:14+08:00",
+    "fse-2027-research|full|30d|2027-01-24T19:59:59+08:00": "2026-12-30T22:45:14+08:00",
+    "fse-td-2027-research-track|full|30d|2027-01-27T19:59:00+08:00": "2026-12-30T22:45:14+08:00",
+    "chase-ds-2027-research-track|full|30d|2027-01-29T19:59:00+08:00": "2026-12-30T22:45:14+08:00"
+  },
+  "deadline_snapshots": {
+    "wikicfp-204229": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-12-31T19:59:59+08:00"
+    },
+    "wikicfp-195317": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-12-31T19:59:59+08:00"
+    },
+    "wikicfp-194961": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-12-31T19:59:59+08:00"
+    },
+    "wikicfp-195434": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-12-31T19:59:59+08:00"
+    },
+    "wikicfp-195293": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-02T19:59:59+08:00"
+    },
+    "wikicfp-194120": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-03T19:59:59+08:00"
+    },
+    "wikicfp-192578": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-03T19:59:59+08:00"
+    },
+    "wikicfp-192722": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-03T19:59:59+08:00"
+    },
+    "wikicfp-204283": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-03T19:59:59+08:00"
+    },
+    "wikicfp-195388": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-03T19:59:59+08:00"
+    },
+    "wikicfp-191586": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-04T19:59:59+08:00"
+    },
+    "wikicfp-200313": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-04T19:59:59+08:00"
+    },
+    "wikicfp-191991": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-04T19:59:59+08:00"
+    },
+    "wikicfp-191479": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-04T19:59:59+08:00"
+    },
+    "wikicfp-191851": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-04T19:59:59+08:00"
+    },
+    "wikicfp-191359": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-04T19:59:59+08:00"
+    },
+    "wikicfp-194798": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-04T19:59:59+08:00"
+    },
+    "wikicfp-194152": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-04T19:59:59+08:00"
+    },
+    "wikicfp-191553": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-04T19:59:59+08:00"
+    },
+    "wikicfp-191990": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-04T19:59:59+08:00"
+    },
+    "wikicfp-191507": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-04T19:59:59+08:00"
+    },
+    "wikicfp-191688": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-04T19:59:59+08:00"
+    },
+    "wikicfp-191741": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-04T19:59:59+08:00"
+    },
+    "issta-2027-research-track": {
+      "abstract_deadline_bjt": "2027-01-09T19:59:59+08:00",
+      "full_deadline_bjt": "2027-01-12T19:59:00+08:00"
+    },
+    "ist-isa-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-14T19:59:00+08:00"
+    },
+    "seams-jf-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-16T19:59:00+08:00"
+    },
+    "techdebt-jf-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-16T19:59:00+08:00"
+    },
+    "ease-2027-research": {
+      "abstract_deadline_bjt": "2027-01-16T19:59:59+08:00",
+      "full_deadline_bjt": "2027-01-23T19:59:59+08:00"
+    },
+    "icpc-jf-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-17T19:59:00+08:00"
+    },
+    "ease-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-23T19:59:00+08:00"
+    },
+    "ease-rp-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-23T19:59:00+08:00"
+    },
+    "techdebt-it-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-23T19:59:00+08:00"
+    },
+    "fse-ip-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-24T19:59:00+08:00"
+    },
+    "fse-2027-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-24T19:59:59+08:00"
+    },
+    "wikicfp-191552": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-24T19:59:59+08:00"
+    },
+    "wikicfp-195227": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-24T19:59:59+08:00"
+    },
+    "fse-td-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-27T19:59:00+08:00"
+    },
+    "chase-ds-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-29T19:59:00+08:00"
+    },
+    "fse-see-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-30T19:59:00+08:00"
+    },
+    "secdev-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-30T19:59:00+08:00"
+    },
+    "icsme-ws-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-31T19:59:00+08:00"
+    },
+    "esem-humanaise-seeait-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-01T19:59:00+08:00"
+    },
+    "jss-saiads-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-01T19:59:00+08:00"
+    },
+    "xp-ip-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-01T19:59:00+08:00"
+    },
+    "xp-rpt-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-01T19:59:00+08:00"
+    },
+    "compsac-2027-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-01T19:59:59+08:00"
+    },
+    "wikicfp-205097": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-02T19:59:59+08:00"
+    },
+    "hotos-2027-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-02T19:59:59+08:00"
+    },
+    "aee-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-12T19:59:00+08:00"
+    },
+    "aiops-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-12T19:59:00+08:00"
+    },
+    "aoci-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-12T19:59:00+08:00"
+    },
+    "comgovai-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-12T19:59:00+08:00"
+    },
+    "dise-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-12T19:59:00+08:00"
+    },
+    "dse-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-12T19:59:00+08:00"
+    },
+    "equals-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-12T19:59:00+08:00"
+    },
+    "fase4games-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-12T19:59:00+08:00"
+    },
+    "humanaise-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-12T19:59:00+08:00"
+    },
+    "jaws-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-12T19:59:00+08:00"
+    },
+    "linkeeos-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-12T19:59:00+08:00"
+    },
+    "nextgen-spm-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-12T19:59:00+08:00"
+    },
+    "rise-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-12T19:59:00+08:00"
+    },
+    "rust-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-12T19:59:00+08:00"
+    },
+    "seas-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-12T19:59:00+08:00"
+    },
+    "ecoop-2027-research-c2": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-12T19:59:59+08:00"
+    },
+    "fse-ivr-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-13T19:59:00+08:00"
+    },
+    "icsme-2027-research-track": {
+      "abstract_deadline_bjt": "2027-02-20T19:59:59+08:00",
+      "full_deadline_bjt": "2027-02-27T19:59:00+08:00"
+    },
+    "icsme-2027-research": {
+      "abstract_deadline_bjt": "2027-02-20T19:59:59+08:00",
+      "full_deadline_bjt": "2027-02-27T19:59:59+08:00"
+    },
+    "re-2027-research": {
+      "abstract_deadline_bjt": "2027-02-23T19:59:59+08:00",
+      "full_deadline_bjt": "2027-03-02T19:59:59+08:00"
+    },
+    "fse-jf-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-26T19:59:00+08:00"
+    },
+    "icfp-2027-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-26T19:59:59+08:00"
+    },
+    "aiware-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-27T19:59:00+08:00"
+    },
+    "csee-t-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-27T19:59:00+08:00"
+    },
+    "fse-pos-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-27T19:59:00+08:00"
+    },
+    "secdev-pra-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-02-27T19:59:00+08:00"
+    },
+    "esem-secute-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-03-01T19:59:00+08:00"
+    },
+    "ease-ip-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-03-02T19:59:00+08:00"
+    },
+    "ease-rpt-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-03-02T19:59:00+08:00"
+    },
+    "ease-sper-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-03-02T19:59:00+08:00"
+    },
+    "ease-tut-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-03-02T19:59:00+08:00"
+    },
+    "esem-prompt-se-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-03-02T19:59:00+08:00"
+    },
+    "re-rp-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-03-02T19:59:00+08:00"
+    },
+    "ase-2027-research-track": {
+      "abstract_deadline_bjt": "2027-03-05T19:59:59+08:00",
+      "full_deadline_bjt": "2027-03-11T19:59:00+08:00"
+    },
+    "ase-2027-research": {
+      "abstract_deadline_bjt": "2027-03-05T19:59:59+08:00",
+      "full_deadline_bjt": "2027-03-11T19:59:59+08:00"
+    },
+    "ease-jf-2027-journal-first": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-03-07T19:59:00+08:00"
+    },
+    "ease-ds-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-03-09T19:59:00+08:00"
+    },
+    "models-2027-research": {
+      "abstract_deadline_bjt": "2027-03-13T19:59:59+08:00",
+      "full_deadline_bjt": "2027-03-20T19:59:59+08:00"
+    },
+    "ease-aid-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-03-16T19:59:00+08:00"
+    },
+    "ease-pv-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-03-17T19:59:00+08:00"
+    },
+    "re-iip-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-03-20T19:59:00+08:00"
+    },
+    "re-next-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-03-20T19:59:00+08:00"
+    },
+    "ist-agentic-arch-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-04-01T19:59:00+08:00"
+    },
+    "fse-comp-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-04-03T19:59:00+08:00"
+    },
+    "oopsla-2027-research-c2": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-04-08T19:59:59+08:00"
+    },
+    "issre-2027-research-track": {
+      "abstract_deadline_bjt": "2027-04-10T19:59:59+08:00",
+      "full_deadline_bjt": "2027-04-17T19:59:00+08:00"
+    },
+    "re-jf-2027-journal-first": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-04-20T19:59:00+08:00"
+    },
+    "re-tut-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-04-20T19:59:00+08:00"
+    },
+    "secdev-pos-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-04-24T19:59:00+08:00"
+    },
+    "icsme-rrt-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-04-29T19:59:00+08:00"
+    },
+    "middleware-2027-research-c2": {
+      "abstract_deadline_bjt": "2027-05-29T19:59:59+08:00",
+      "full_deadline_bjt": "2027-06-05T19:59:59+08:00"
+    },
+    "icsme-pos-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-06-01T19:59:00+08:00"
+    },
+    "jss-rtase-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-06-01T19:59:00+08:00"
+    },
+    "re-ds-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-06-04T19:59:00+08:00"
+    },
+    "re-ptd-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-06-04T19:59:00+08:00"
+    },
+    "re-art-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-06-08T19:59:00+08:00"
+    },
+    "re-odi-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-06-08T19:59:00+08:00"
+    },
+    "wikicfp-204444": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-06-08T19:59:59+08:00"
+    },
+    "icse-2028-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-07-03T19:59:00+08:00"
+    },
+    "issre-jf-2027-journal-first": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-07-21T19:59:00+08:00"
+    },
+    "msr-mc-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-12-24T19:59:00+08:00"
+    },
+    "msr-it-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-12-19T19:59:00+08:00"
+    },
+    "jss-ast-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-12-16T19:59:00+08:00"
+    },
+    "ispass-2027-research": {
+      "abstract_deadline_bjt": "2026-12-12T19:59:59+08:00",
+      "full_deadline_bjt": "2026-12-19T19:59:59+08:00"
+    },
+    "saner-jft-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-12-09T19:59:00+08:00"
+    },
+    "seams-at-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-12-08T19:59:00+08:00"
+    },
+    "cc-2027-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-12-04T19:59:59+08:00"
+    },
+    "osdi-2027-research": {
+      "abstract_deadline_bjt": "2026-12-02T06:59:59+08:00",
+      "full_deadline_bjt": "2026-12-09T06:59:59+08:00"
+    },
+    "middleware-2027-research-c1": {
+      "abstract_deadline_bjt": "2026-11-28T19:59:00+08:00",
+      "full_deadline_bjt": "2026-12-05T19:59:00+08:00"
+    },
+    "q-se-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-28T19:59:00+08:00"
+    },
+    "icpc-era-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-27T19:59:00+08:00"
+    },
+    "iwsib-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-24T19:59:00+08:00"
+    },
+    "ecoop-2027-research-c1": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-20T19:59:59+08:00"
+    },
+    "icpc-rene-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-19T19:59:00+08:00"
+    },
+    "forge-db-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-16T19:59:00+08:00"
+    },
+    "icse-ds-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-15T19:59:00+08:00"
+    },
+    "agent-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "aiperf-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "amplify-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "case2space-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "chainsec-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "dtwise-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "designing-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "encycris-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "greens-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "hugs-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "icse-ict-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "icse-src-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "ide-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "llm4code-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "mo2re-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "msr-rr-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "nlbse-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "raise-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "recode-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "serp4iot-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "sers-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "sesos-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "swebok-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "trustedsoftwair-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "uise-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "wsese-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-14T19:59:00+08:00"
+    },
+    "pldi-2027-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-13T19:59:59+08:00"
+    },
+    "refsq-rt-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-13T19:59:00+08:00"
+    },
+    "msr-dt-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-11T19:59:00+08:00"
+    },
+    "agentverify-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-07T19:59:00+08:00"
+    },
+    "cain-it-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-07T19:59:00+08:00"
+    },
+    "formalise-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-07T19:59:00+08:00"
+    },
+    "saner-rr-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-07T19:59:00+08:00"
+    },
+    "refsq-2027-research": {
+      "abstract_deadline_bjt": "2026-11-06T19:59:59+08:00",
+      "full_deadline_bjt": "2026-11-13T19:59:59+08:00"
+    },
+    "caise-2027-research": {
+      "abstract_deadline_bjt": "2026-11-05T19:59:59+08:00",
+      "full_deadline_bjt": "2026-11-16T19:59:59+08:00"
+    },
+    "icst-2027-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-03T19:59:59+08:00"
+    },
+    "wikicfp-203938": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-11-03T19:59:59+08:00"
+    },
+    "wikicfp-199950": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-10-31T19:59:59+08:00"
+    },
+    "ast-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-10-31T19:59:00+08:00"
+    },
+    "cain-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-10-31T19:59:00+08:00"
+    },
+    "forge-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-10-31T19:59:00+08:00"
+    },
+    "icse-jf-2027-journal-first": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-10-31T19:59:00+08:00"
+    },
+    "icpc-2027-research-track": {
+      "abstract_deadline_bjt": "2026-10-30T19:59:59+08:00",
+      "full_deadline_bjt": "2026-11-06T19:59:00+08:00"
+    },
+    "techdebt-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-10-27T19:59:00+08:00"
+    },
+    "icse-chase-2027-research": {
+      "abstract_deadline_bjt": "2026-10-24T19:59:59+08:00",
+      "full_deadline_bjt": "2026-10-31T19:59:59+08:00"
+    },
+    "pepm-2027-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-10-24T19:59:59+08:00"
+    },
+    "chase-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-10-24T19:59:00+08:00"
+    },
+    "icse-nier-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-10-24T19:59:00+08:00"
+    },
+    "icse-seet-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-10-24T19:59:00+08:00"
+    },
+    "icse-seip-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-10-24T19:59:00+08:00"
+    },
+    "icse-seis-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-10-24T19:59:00+08:00"
+    },
+    "icse-t-tb-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-10-24T19:59:00+08:00"
+    },
+    "icse-tdt-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-10-24T19:59:00+08:00"
+    },
+    "saner-era-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-10-24T19:59:00+08:00"
+    },
+    "saner-it-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-10-24T19:59:00+08:00"
+    },
+    "saner-rene-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-10-24T19:59:00+08:00"
+    },
+    "saner-sp-pt-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-10-24T19:59:00+08:00"
+    },
+    "saner-tdt-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-10-24T19:59:00+08:00"
+    },
+    "seams-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-10-22T19:59:00+08:00"
+    },
+    "msr-2027-research-track": {
+      "abstract_deadline_bjt": "2026-10-21T19:59:59+08:00",
+      "full_deadline_bjt": "2026-10-24T19:59:00+08:00"
+    },
+    "etaps-2027-research-c2": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-10-16T19:59:59+08:00"
+    },
+    "oopsla-2027-research-c1": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-10-15T19:59:59+08:00"
+    },
+    "vmcai-2027-research-c2": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-10-01T19:59:59+08:00"
+    },
+    "saner-2027-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-09-26T19:59:00+08:00"
+    },
+    "vmcai-2027-research-c1": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-09-24T19:59:59+08:00"
+    },
+    "saner-2027-research": {
+      "abstract_deadline_bjt": "2026-09-22T19:59:59+08:00",
+      "full_deadline_bjt": "2026-09-26T19:59:59+08:00"
+    },
+    "wikicfp-202523": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-09-07T19:59:59+08:00"
+    },
+    "tosem-humanai-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-09-02T19:59:00+08:00"
+    },
+    "aism-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-08-08T19:59:00+08:00"
+    },
+    "icsob-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-08-04T19:59:00+08:00"
+    },
+    "rase-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-07-25T19:59:00+08:00"
+    },
+    "ase-src-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-07-24T19:59:00+08:00"
+    },
+    "issre-dos-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-07-23T19:59:00+08:00"
+    },
+    "mas-gain-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-07-23T19:59:00+08:00"
+    },
+    "iceccs-2026-research": {
+      "abstract_deadline_bjt": "2026-07-21T19:59:59+08:00",
+      "full_deadline_bjt": "2026-07-21T19:59:59+08:00"
+    },
+    "issre-j1c2-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-07-21T19:59:00+08:00"
+    },
+    "scored-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-07-20T19:59:00+08:00"
+    },
+    "asyde-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-07-18T19:59:00+08:00"
+    },
+    "apsec-2026-research": {
+      "abstract_deadline_bjt": "2026-07-14T19:59:59+08:00",
+      "full_deadline_bjt": "2026-07-21T19:59:59+08:00"
+    },
+    "apsec-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-07-14T19:59:00+08:00"
+    },
+    "icsoc-2026-research-c2": {
+      "abstract_deadline_bjt": "2026-07-13T19:59:59+08:00",
+      "full_deadline_bjt": "2026-07-20T19:59:59+08:00"
+    },
+    "popl-2027-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-07-10T19:59:59+08:00"
+    },
+    "fta-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-07-07T19:59:00+08:00"
+    },
+    "esem-idoese-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-07-04T19:59:00+08:00"
+    },
+    "esem-jfp-2026-journal-first": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-07-02T19:59:00+08:00"
+    },
+    "icse-2027-research": {
+      "abstract_deadline_bjt": "2026-06-24T19:59:59+08:00",
+      "full_deadline_bjt": "2027-01-06T19:59:59+08:00"
+    },
+    "aplas-2026-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-06-23T19:59:59+08:00"
+    },
+    "icfem-2026-research": {
+      "abstract_deadline_bjt": "2026-06-23T19:59:59+08:00",
+      "full_deadline_bjt": "2026-06-23T19:59:59+08:00"
+    },
+    "rv-2026-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-06-17T19:59:59+08:00"
+    },
+    "issre-fa-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-06-16T19:59:00+08:00"
+    },
+    "scam-2026-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-06-12T19:59:59+08:00"
+    },
+    "middleware-2026-research-c2": {
+      "abstract_deadline_bjt": "2026-05-30T19:59:59+08:00",
+      "full_deadline_bjt": "2026-06-06T19:59:59+08:00"
+    },
+    "esem-ervr-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-05-30T19:59:00+08:00"
+    },
+    "etaps-2027-research-c1": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-05-29T19:59:59+08:00"
+    },
+    "esem-igc-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-05-28T19:59:00+08:00"
+    },
+    "atva-2026-research": {
+      "abstract_deadline_bjt": "2026-05-20T19:59:59+08:00",
+      "full_deadline_bjt": "2026-05-22T19:59:59+08:00"
+    },
+    "ase-nier-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-05-13T19:59:00+08:00"
+    },
+    "esem-2026-research": {
+      "abstract_deadline_bjt": "2026-05-12T19:59:59+08:00",
+      "full_deadline_bjt": "2026-03-11T19:59:59+08:00"
+    },
+    "ase-td-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-05-12T19:59:00+08:00"
+    },
+    "icsoc-2026-research-c1": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-05-11T19:59:59+08:00"
+    },
+    "seke-2026-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-05-11T12:59:59+08:00"
+    },
+    "sas-2026-research": {
+      "abstract_deadline_bjt": "2026-05-02T19:59:59+08:00",
+      "full_deadline_bjt": "2026-05-08T19:59:59+08:00"
+    },
+    "internetware-2026-research-c2": {
+      "abstract_deadline_bjt": "2026-04-28T19:59:59+08:00",
+      "full_deadline_bjt": "2026-05-05T19:59:59+08:00"
+    },
+    "issre-2026-research": {
+      "abstract_deadline_bjt": "2026-04-25T19:59:59+08:00",
+      "full_deadline_bjt": "2026-04-25T19:59:59+08:00"
+    },
+    "ase-is-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-04-24T19:59:00+08:00"
+    },
+    "wikicfp-192734": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-04-16T19:59:59+08:00"
+    },
+    "dsd-rpt-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-04-16T19:59:00+08:00"
+    },
+    "seaa-rpt-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-04-16T19:59:00+08:00"
+    },
+    "esem-rr-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-04-14T19:59:00+08:00"
+    },
+    "qrs-2026-research": {
+      "abstract_deadline_bjt": "2026-04-09T19:59:59+08:00",
+      "full_deadline_bjt": "2026-04-23T19:59:59+08:00"
+    },
+    "internetware-2026-research-c1": {
+      "abstract_deadline_bjt": "2026-03-29T19:59:59+08:00",
+      "full_deadline_bjt": "2026-04-05T19:59:59+08:00"
+    },
+    "ase-2026-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-03-27T19:59:59+08:00"
+    },
+    "sosp-2026-research": {
+      "abstract_deadline_bjt": "2026-03-27T19:59:59+08:00",
+      "full_deadline_bjt": "2026-04-02T19:59:59+08:00"
+    },
+    "icws-2026-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-03-23T19:59:59+08:00"
+    },
+    "sse-2026-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-03-23T19:59:59+08:00"
+    },
+    "models-2026-research": {
+      "abstract_deadline_bjt": "2026-03-21T19:59:59+08:00",
+      "full_deadline_bjt": "2026-03-28T19:59:59+08:00"
+    },
+    "oopsla-2026-research-c2": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-03-18T19:59:59+08:00"
+    },
+    "lctes-2026-research": {
+      "abstract_deadline_bjt": "2026-03-14T19:59:59+08:00",
+      "full_deadline_bjt": "2026-03-21T19:59:59+08:00"
+    },
+    "wikicfp-192407": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-03-03T19:59:59+08:00"
+    },
+    "cp-2026-research": {
+      "abstract_deadline_bjt": "2026-03-03T19:00:00+08:00",
+      "full_deadline_bjt": "2026-03-15T19:00:00+08:00"
+    },
+    "tase-2026-research": {
+      "abstract_deadline_bjt": "2026-03-02T19:59:59+08:00",
+      "full_deadline_bjt": "2026-03-08T19:59:59+08:00"
+    },
+    "icsme-2026-research": {
+      "abstract_deadline_bjt": "2026-02-28T19:59:59+08:00",
+      "full_deadline_bjt": "2026-03-07T19:59:59+08:00"
+    },
+    "compsac-2026-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-02-21T19:59:59+08:00"
+    },
+    "data4softsec-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-02-21T19:59:00+08:00"
+    },
+    "ssbse-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-02-21T19:59:00+08:00"
+    },
+    "icfp-2026-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-02-20T19:59:59+08:00"
+    },
+    "re-2026-research": {
+      "abstract_deadline_bjt": "2026-02-17T19:59:59+08:00",
+      "full_deadline_bjt": "2026-02-24T19:59:59+08:00"
+    },
+    "ecoop-2026-research-c2": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-02-13T19:59:59+08:00"
+    },
+    "issta-2026-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-01-30T19:59:59+08:00"
+    },
+    "ease-2026-research": {
+      "abstract_deadline_bjt": "2026-01-17T19:59:59+08:00",
+      "full_deadline_bjt": "2026-01-24T19:59:59+08:00"
+    },
+    "promise-2026-research-track": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2026-01-17T19:59:00+08:00"
+    },
+    "icst-2026-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2025-12-23T19:59:59+08:00"
+    },
+    "wikicfp-191211": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2025-12-23T19:59:59+08:00"
+    },
+    "middleware-2026-research-c1": {
+      "abstract_deadline_bjt": "2025-12-10T19:59:59+08:00",
+      "full_deadline_bjt": "2025-12-13T19:59:59+08:00"
+    },
+    "ispass-2026-research": {
+      "abstract_deadline_bjt": "2025-12-09T06:00:00+08:00",
+      "full_deadline_bjt": "2025-12-16T06:00:00+08:00"
+    },
+    "osdi-2026-research": {
+      "abstract_deadline_bjt": "2025-12-05T06:59:59+08:00",
+      "full_deadline_bjt": "2025-12-12T06:59:59+08:00"
+    },
+    "ecoop-2026-research-c1": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2025-11-28T19:59:59+08:00"
+    },
+    "fm-2026-research": {
+      "abstract_deadline_bjt": "2025-11-26T19:59:59+08:00",
+      "full_deadline_bjt": "2025-12-03T19:59:59+08:00"
+    },
+    "caise-2026-research": {
+      "abstract_deadline_bjt": "2025-11-22T19:59:59+08:00",
+      "full_deadline_bjt": "2025-11-29T19:59:59+08:00"
+    },
+    "pldi-2026-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2025-11-14T19:59:59+08:00"
+    },
+    "wikicfp-189493": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2025-11-08T19:59:59+08:00"
+    },
+    "wikicfp-188789": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2025-10-27T19:59:59+08:00"
+    },
+    "pepm-2026-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2025-10-25T19:59:59+08:00"
+    },
+    "icse-chase-2026-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2025-10-24T19:59:59+08:00"
+    },
+    "msr-2026-research": {
+      "abstract_deadline_bjt": "2025-10-21T19:59:59+08:00",
+      "full_deadline_bjt": "2025-10-24T19:59:59+08:00"
+    },
+    "icpc-2026-research": {
+      "abstract_deadline_bjt": "2025-10-21T05:00:00+08:00",
+      "full_deadline_bjt": "2025-10-24T19:59:59+08:00"
+    },
+    "etaps-2026-research-c2": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2025-10-17T19:59:59+08:00"
+    },
+    "oopsla-2026-research-c1": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2025-10-11T19:59:59+08:00"
+    },
+    "refsq-2026-research": {
+      "abstract_deadline_bjt": "2025-10-11T19:59:59+08:00",
+      "full_deadline_bjt": "2025-10-18T19:59:59+08:00"
+    },
+    "saner-2026-research": {
+      "abstract_deadline_bjt": "2025-10-10T19:59:59+08:00",
+      "full_deadline_bjt": "2025-10-17T19:59:59+08:00"
+    },
+    "vmcai-2026-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2025-09-16T19:59:59+08:00"
+    },
+    "fse-2026-research": {
+      "abstract_deadline_bjt": "2025-09-05T19:59:59+08:00",
+      "full_deadline_bjt": "2025-09-12T19:59:59+08:00"
+    },
+    "icse-2026-research-c2": {
+      "abstract_deadline_bjt": "2025-07-12T19:59:59+08:00",
+      "full_deadline_bjt": "2025-07-19T19:59:59+08:00"
+    },
+    "popl-2026-research": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2025-07-11T19:59:59+08:00"
+    },
+    "etaps-2026-research-c1": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2025-06-04T19:59:59+08:00"
+    },
+    "icse-2026-research-c1": {
+      "abstract_deadline_bjt": "2025-03-08T19:59:59+08:00",
+      "full_deadline_bjt": "2025-03-15T19:59:59+08:00"
+    },
+    "wikicfp-185481": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2025-03-04T19:59:59+08:00"
+    },
+    "wikicfp-180862": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2024-06-22T19:59:59+08:00"
+    },
+    "wikicfp-178851": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2024-04-20T19:59:59+08:00"
+    },
+    "wikicfp-170620": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2023-05-05T19:59:59+08:00"
+    },
+    "wikicfp-170618": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2023-03-11T19:59:59+08:00"
+    },
+    "wikicfp-170737": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2023-03-09T19:59:59+08:00"
+    },
+    "wikicfp-153594": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2022-05-16T19:59:59+08:00"
+    },
+    "wikicfp-154332": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2022-05-16T19:59:59+08:00"
+    },
+    "wikicfp-155660": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2022-05-05T19:59:59+08:00"
+    },
+    "wikicfp-122564": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2021-04-24T19:59:59+08:00"
+    },
+    "wikicfp-123642": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2021-02-20T19:59:59+08:00"
+    },
+    "wikicfp-100012": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2020-05-25T19:59:59+08:00"
+    },
+    "wikicfp-88589": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2019-08-13T19:59:59+08:00"
+    },
+    "wikicfp-89743": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2019-07-13T19:59:59+08:00"
+    },
+    "wikicfp-77999": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2018-07-09T19:59:59+08:00"
+    },
+    "wikicfp-74486": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2018-05-22T19:59:59+08:00"
+    },
+    "wikicfp-72580": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2018-05-05T19:59:59+08:00"
+    },
+    "wikicfp-59431": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2017-04-25T19:59:59+08:00"
+    },
+    "wikicfp-61552": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2017-04-22T19:59:59+08:00"
+    },
+    "wikicfp-56675": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2016-12-17T19:59:59+08:00"
+    }
+  }
 }
