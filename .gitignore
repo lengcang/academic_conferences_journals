@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Node / Vite
+web/node_modules/
+web/dist/
+*.log
+
+# Local secrets & dev mock state
+.env
+.env.local
+data/local_dev_kv.json
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

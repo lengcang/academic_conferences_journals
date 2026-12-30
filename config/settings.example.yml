@@ -1,0 +1,36 @@
+# 环境变量配置示例（请勿将真实密钥提交到公开仓库！本地测试可复制为 .env，线上填到 GitHub Secrets）
+
+# ================= 1. 通知渠道（至少配一种，全部支持同时开启） =================
+# [推荐] WxPusher 微信原生推送（二选一：方式 A 极简 SPT，或方式 B 应用+主题群发）
+# 方式 A：单人/多人极简推送 Token（逗号分隔）
+WXPUSHER_SPTS: ""
+
+# 方式 B：应用 Token + 主题 ID 或 UID 列表（适合几个人扫码关注后自动群发）
+WXPUSHER_APP_TOKEN: ""
+WXPUSHER_TOPIC_IDS: ""
+WXPUSHER_UIDS: ""
+
+# [可选] PushPlus 微信推送
+PUSHPLUS_TOKEN: ""
+PUSHPLUS_TOPIC: ""
+
+# [可选] 飞书 / 钉钉 / 企业微信群机器人 Webhook
+FEISHU_WEBHOOK_URL: ""
+DINGTALK_WEBHOOK_URL: ""
+WECOM_WEBHOOK_URL: ""
+
+# [可选] ntfy 开源推送（安卓安装 ntfy App 订阅同一个随机 Topic 即可收原生弹窗）
+NTFY_SERVER_URL: "https://ntfy.sh"
+NTFY_TOPIC: ""
+NTFY_TOKEN: ""
+
+# ================= 2. 腾讯云 EdgeOne Pages 双向同步（上线后填写） =================
+# 您的 EdgeOne Pages 免费二级域名，例如 https://se-deadlines.edgeone.app
+EDGE_API_BASE_URL: ""
+# 自定义同步密钥（与 EdgeOne 环境变量 SYNC_SECRET 保持一致）
+SYNC_SECRET: ""
+
+# ================= 3. 可选：AI 辅助解析复杂自定义网址（留空则仅用免费规则引擎） =================
+LLM_API_KEY: ""
+LLM_BASE_URL: "https://api.deepseek.com/v1"
+LLM_MODEL: "deepseek-chat"

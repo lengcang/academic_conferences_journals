@@ -1,0 +1,184 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SE-Testing-Deadline-Tracker//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:软工与测试会议/刊物截稿提醒
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:issta-2027-research-abstract@se-testing-deadlines
+DTSTAMP:20261230T092106Z
+DTSTART:20270109T105959Z
+DTEND:20270109T115959Z
+SUMMARY:[摘要截稿] ISSTA 2027 [CCF-A] (Research Track)
+DESCRIPTION:ACM SIGSOFT International Symposium on Software Testing and Ana
+ lysis\n摘要截稿（北京时间）：2027-01-09 19:59\n原时区时间
+ ：2027-01-08 23:59:59 (AoE)\n举办信息：2027-09-07 ~ 2027-09-10 Singa
+ pore\n官网：https://conf.researchr.org/home/issta-2027
+URL:https://conf.researchr.org/home/issta-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ISSTA 2027 摘要截稿前30天提醒
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ISSTA 2027 摘要截稿最后7天冲刺提醒
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:issta-2027-research-full@se-testing-deadlines
+DTSTAMP:20261230T092106Z
+DTSTART:20270112T105959Z
+DTEND:20270112T115959Z
+SUMMARY:[全文截稿] ISSTA 2027 [CCF-A] (Research Track)
+DESCRIPTION:ACM SIGSOFT International Symposium on Software Testing and Ana
+ lysis\n全文截稿（北京时间）：2027-01-12 19:59\n原时区时间
+ ：2027-01-11 23:59:59 (AoE)\n举办信息：2027-09-07 ~ 2027-09-10 Singa
+ pore\n官网：https://conf.researchr.org/home/issta-2027
+URL:https://conf.researchr.org/home/issta-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ISSTA 2027 全文截稿前30天提醒
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ISSTA 2027 全文截稿最后7天冲刺提醒
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:icsme-2027-research-abstract@se-testing-deadlines
+DTSTAMP:20261230T092106Z
+DTSTART:20270220T105959Z
+DTEND:20270220T115959Z
+SUMMARY:[摘要截稿] ICSME 2027 [CCF-B] (Research Track)
+DESCRIPTION:IEEE International Conference on Software Maintenance and Evolu
+ tion\n摘要截稿（北京时间）：2027-02-20 19:59\n原时区时间
+ ：2027-02-19 23:59:59 (AoE)\n举办信息：2027-09-07 ~ 2027-09-11 TBD\n
+ 官网：https://conf.researchr.org/home/icsme-2027
+URL:https://conf.researchr.org/home/icsme-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICSME 2027 摘要截稿前30天提醒
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICSME 2027 摘要截稿最后7天冲刺提醒
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:icsme-2027-research-full@se-testing-deadlines
+DTSTAMP:20261230T092106Z
+DTSTART:20270227T105959Z
+DTEND:20270227T115959Z
+SUMMARY:[全文截稿] ICSME 2027 [CCF-B] (Research Track)
+DESCRIPTION:IEEE International Conference on Software Maintenance and Evolu
+ tion\n全文截稿（北京时间）：2027-02-27 19:59\n原时区时间
+ ：2027-02-26 23:59:59 (AoE)\n举办信息：2027-09-07 ~ 2027-09-11 TBD\n
+ 官网：https://conf.researchr.org/home/icsme-2027
+URL:https://conf.researchr.org/home/icsme-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICSME 2027 全文截稿前30天提醒
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ICSME 2027 全文截稿最后7天冲刺提醒
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ase-2027-research-abstract@se-testing-deadlines
+DTSTAMP:20261230T092106Z
+DTSTART:20270305T105959Z
+DTEND:20270305T115959Z
+SUMMARY:[摘要截稿] ASE 2027 [CCF-A] (Research Track)
+DESCRIPTION:IEEE/ACM International Conference on Automated Software Enginee
+ ring\n摘要截稿（北京时间）：2027-03-05 19:59\n原时区时间
+ ：2027-03-04 23:59:59 (AoE)\n举办信息：2027-10-24 ~ 2027-10-28 El Pa
+ so\, Texas\, USA\n官网：https://conf.researchr.org/home/ase-2027
+URL:https://conf.researchr.org/home/ase-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASE 2027 摘要截稿前30天提醒
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASE 2027 摘要截稿最后7天冲刺提醒
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ase-2027-research-full@se-testing-deadlines
+DTSTAMP:20261230T092106Z
+DTSTART:20270311T105959Z
+DTEND:20270311T115959Z
+SUMMARY:[全文截稿] ASE 2027 [CCF-A] (Research Track)
+DESCRIPTION:IEEE/ACM International Conference on Automated Software Enginee
+ ring\n全文截稿（北京时间）：2027-03-11 19:59\n原时区时间
+ ：2027-03-10 23:59:59 (AoE)\n举办信息：2027-10-24 ~ 2027-10-28 El Pa
+ so\, Texas\, USA\n官网：https://conf.researchr.org/home/ase-2027
+URL:https://conf.researchr.org/home/ase-2027
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASE 2027 全文截稿前30天提醒
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ASE 2027 全文截稿最后7天冲刺提醒
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:issre-2027-research-abstract@se-testing-deadlines
+DTSTAMP:20261230T092106Z
+DTSTART:20270410T105959Z
+DTEND:20270410T115959Z
+SUMMARY:[摘要截稿] ISSRE 2027 [CCF-B] (Research Track)
+DESCRIPTION:IEEE International Symposium on Software Reliability Engineerin
+ g\n摘要截稿（北京时间）：2027-04-10 19:59\n原时区时间：20
+ 27-04-09 23:59:59 (AoE)\n举办信息：2027-10-19 ~ 2027-10-22 TBD\n官
+ 网：https://issre.github.io/2027/
+URL:https://issre.github.io/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ISSRE 2027 摘要截稿前30天提醒
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ISSRE 2027 摘要截稿最后7天冲刺提醒
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:issre-2027-research-full@se-testing-deadlines
+DTSTAMP:20261230T092106Z
+DTSTART:20270417T105959Z
+DTEND:20270417T115959Z
+SUMMARY:[全文截稿] ISSRE 2027 [CCF-B] (Research Track)
+DESCRIPTION:IEEE International Symposium on Software Reliability Engineerin
+ g\n全文截稿（北京时间）：2027-04-17 19:59\n原时区时间：20
+ 27-04-16 23:59:59 (AoE)\n举办信息：2027-10-19 ~ 2027-10-22 TBD\n官
+ 网：https://issre.github.io/2027/
+URL:https://issre.github.io/2027/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ISSRE 2027 全文截稿前30天提醒
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ISSRE 2027 全文截稿最后7天冲刺提醒
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

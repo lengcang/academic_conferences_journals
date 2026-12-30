@@ -1,0 +1,18 @@
+{
+  "name": "软工与测试截稿追踪看板",
+  "short_name": "软工截稿提醒",
+  "description": "软件工程与软件测试国际/国内会议、期刊专刊与测试大会投稿截止时间（北京时间）自动追踪与提醒",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

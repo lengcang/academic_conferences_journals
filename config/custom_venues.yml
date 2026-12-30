@@ -1,0 +1,17 @@
+# 用户自定义添加的会议/期刊网址（本地/仓库备份版）
+# 说明：部署到 EdgeOne Pages 后，您可以直接在网页端点击「+ 添加自定义会议/期刊」填写名称和网址，
+# 云端会自动同步；也可以直接在此文件中手动追加条目（与网页端数据自动合并）。
+
+custom_venues: []
+  # 示例：取消下方注释即可通过文件方式添加一个自定义网址
+  # - id: custom-example-workshop
+  #   name: "My Testing Workshop 2027"
+  #   url: "https://conf.researchr.org/home/issta-2027"
+  #   category: "intl_conf"            # intl_conf | intl_journal_si | domestic_cn | industry_testing
+  #   sub_fields: ["软件测试"]
+  #   rank_label: "重点关注"
+  #   track: "Research Track"
+  #   auto_parse: true                 # true = 云端自动访问网址并解析截稿时间
+  #   # abstract_deadline_bjt: "2027-05-10 23:59"   # 选填：若手动填写北京时间，将覆盖自动抓取
+  #   # full_deadline_bjt: "2027-05-17 23:59"       # 选填
+  #   subscribed: true

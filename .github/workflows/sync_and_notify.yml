@@ -1,0 +1,89 @@
+name: 软工与测试截稿每日同步与推送 (北京时间)
+
+on:
+  schedule:
+    # UTC 00:30 = 北京时间 08:30；UTC 12:30 = 北京时间 20:30
+    - cron: "30 0,12 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "运行模式（sync = 正常抓取并推送提醒；test-notify = 立即发一条测试通知到手机）"
+        required: true
+        default: "sync"
+        type: choice
+        options:
+          - sync
+          - dry-run
+          - test-notify
+
+permissions:
+  contents: write
+
+jobs:
+  sync-and-notify:
+    runs-on: ubuntu-latest
+    env:
+      # 1. WxPusher 微信原生推送（主力首选：二选一配 SPT 或 APP_TOKEN+TOPIC_IDS/UIDS）
+      WXPUSHER_SPTS: ${{ secrets.WXPUSHER_SPTS }}
+      WXPUSHER_APP_TOKEN: ${{ secrets.WXPUSHER_APP_TOKEN }}
+      WXPUSHER_TOPIC_IDS: ${{ secrets.WXPUSHER_TOPIC_IDS }}
+      WXPUSHER_UIDS: ${{ secrets.WXPUSHER_UIDS }}
+      # 2. 其他可选非邮件推送渠道（配了哪个就自动启用哪个）
+      PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
+      PUSHPLUS_TOPIC: ${{ secrets.PUSHPLUS_TOPIC }}
+      FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+      DINGTALK_WEBHOOK_URL: ${{ secrets.DINGTALK_WEBHOOK_URL }}
+      WECOM_WEBHOOK_URL: ${{ secrets.WECOM_WEBHOOK_URL }}
+      NTFY_SERVER_URL: ${{ secrets.NTFY_SERVER_URL }}
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+      # 3. 腾讯云 EdgeOne Pages 双向同步（将网页自定义网址拉回来、把最新数据推上去）
+      EDGE_API_BASE_URL: ${{ secrets.EDGE_API_BASE_URL }}
+      SYNC_SECRET: ${{ secrets.SYNC_SECRET }}
+      # 4. 可选：复杂自定义网址 AI 辅助解析（不填则纯用免费规则引擎）
+      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+      LLM_MODEL: ${{ secrets.LLM_MODEL }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+    steps:
+      - name: 检出仓库代码
+        uses: actions/checkout@v4
+
+      - name: 配置 Python 3.12 环境
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "collector/requirements.txt"
+
+      - name: 安装采集与推送依赖
+        run: pip install -r collector/requirements.txt
+
+      - name: 运行单元测试保障时区与提醒逻辑准确
+        run: python -m pytest collector/tests -q
+
+      - name: 执行测试推送（仅 test-notify 模式）
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'test-notify' }}
+        run: python -m collector.main --test-notify
+
+      - name: 执行演练模式（仅 dry-run 模式）
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'dry-run' }}
+        run: python -m collector.main --dry-run
+
+      - name: 执行全量抓取、北京时间换算与 4 节点自动推送
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.mode == 'sync' }}
+        run: python -m collector.main
+
+      - name: 回写最新数据与幂等提醒日志（防止 60 天不活跃停用）
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.mode == 'sync' }}
+        run: |
+          git config user.name "deadline-tracker-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/ web/public/data/
+          if git diff --staged --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "chore(data): 自动同步最新截稿时间与提醒日志 [skip ci]"
+            git push
+          fi

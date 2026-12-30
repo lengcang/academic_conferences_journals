@@ -1,0 +1,21 @@
+{
+  "generated_at_bjt": "2026-12-30T17:21:05+08:00",
+  "sources": [
+    {
+      "source": "preset",
+      "label": "内置精选名录 (国际/国内会议、顶刊与行业大会)",
+      "status": "ok",
+      "count": 33,
+      "message": "已加载 33 条预置精选条目",
+      "last_run_bjt": "2026-12-30T17:21:05+08:00"
+    },
+    {
+      "source": "custom_url",
+      "label": "用户自定义添加网址智能解析",
+      "status": "ok",
+      "count": 0,
+      "message": "共处理 0 条自定义网址（自动识别成功 0 条，待人工确认 0 条）",
+      "last_run_bjt": "2026-12-30T17:21:05+08:00"
+    }
+  ]
+}
