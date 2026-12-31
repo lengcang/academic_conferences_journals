@@ -1,132 +1,8 @@
 {
-  "generated_at_bjt": "2026-12-31T15:04:42+08:00",
+  "generated_at_bjt": "2027-01-01T04:04:53+08:00",
   "timezone": "Asia/Shanghai (UTC+8)",
-  "total": 346,
+  "total": 264,
   "venues": [
-    {
-      "id": "wikicfp-204229",
-      "slug": "cata-2027",
-      "name": "CATA 2027",
-      "full_name": "ISCA 42nd International Conference on Computers and Their Applications",
-      "category": "intl_conf",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204229&copyownerid=66802",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2027,
-      "track": "CFP",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-12-31T19:59:59+08:00",
-      "full_deadline_raw": "Dec 30, 2026 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": true,
-      "conference_date": "Mar 22, 2027 - Mar 23, 2027",
-      "place": "New Orleans, Louisiana, USA",
-      "comment": "来自 WikiCFP 征稿聚合（建议点击官网核对精确时刻）",
-      "source": "wikicfp",
-      "default_subscribed": false,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
-    },
-    {
-      "id": "wikicfp-195317",
-      "slug": "icccs-2027",
-      "name": "ICCCS 2027",
-      "full_name": "IEEE--2027 12th International Conference on Computer and Communication Systems (ICCCS 2027)",
-      "category": "intl_conf",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195317&copyownerid=13881",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2027,
-      "track": "CFP",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-12-31T19:59:59+08:00",
-      "full_deadline_raw": "Dec 30, 2026 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": true,
-      "conference_date": "Apr 16, 2027 - Apr 19, 2027",
-      "place": "Shenzhen, China",
-      "comment": "来自 WikiCFP 征稿聚合（建议点击官网核对精确时刻）",
-      "source": "wikicfp",
-      "default_subscribed": false,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
-    },
-    {
-      "id": "wikicfp-194961",
-      "slug": "icict-2027",
-      "name": "ICICT 2027",
-      "full_name": "Springer--2027 The 10th International Conference on Information and Computer Technologies (ICICT 2027)",
-      "category": "intl_conf",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194961&copyownerid=13881",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2027,
-      "track": "CFP",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-12-31T19:59:59+08:00",
-      "full_deadline_raw": "Dec 30, 2026 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": true,
-      "conference_date": "Mar 10, 2027 - Mar 12, 2027",
-      "place": "Hawaii-Honolulu, USA",
-      "comment": "来自 WikiCFP 征稿聚合（建议点击官网核对精确时刻）",
-      "source": "wikicfp",
-      "default_subscribed": false,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
-    },
-    {
-      "id": "wikicfp-195434",
-      "slug": "ieee-mlcc-2027",
-      "name": "IEEE MLCC 2027",
-      "full_name": "IEEE--2027 International Conference on Machine Learning and Cognitive Computing (MLCC 2027)",
-      "category": "intl_conf",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195434&copyownerid=13881",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2027,
-      "track": "CFP",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-12-31T19:59:59+08:00",
-      "full_deadline_raw": "Dec 30, 2026 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": true,
-      "conference_date": "Apr 24, 2027 - Apr 26, 2027",
-      "place": "Chongqing, China",
-      "comment": "来自 WikiCFP 征稿聚合（建议点击官网核对精确时刻）",
-      "source": "wikicfp",
-      "default_subscribed": false,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
-    },
     {
       "id": "wikicfp-195293",
       "slug": "iccae-ei-2027",
@@ -156,7 +32,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-194120",
@@ -189,7 +65,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "wikicfp-192578",
@@ -222,7 +98,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "wikicfp-192722",
@@ -253,7 +129,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-204283",
@@ -284,7 +160,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-195388",
@@ -315,7 +191,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "wikicfp-191586",
@@ -346,7 +222,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-200313",
@@ -377,7 +253,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-191991",
@@ -408,7 +284,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-191479",
@@ -439,7 +315,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "wikicfp-191851",
@@ -470,7 +346,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-191359",
@@ -503,7 +379,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-194798",
@@ -536,7 +412,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-194152",
@@ -569,7 +445,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-191553",
@@ -600,7 +476,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "wikicfp-191990",
@@ -631,7 +507,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "wikicfp-191507",
@@ -662,7 +538,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "wikicfp-191688",
@@ -693,7 +569,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "wikicfp-191741",
@@ -724,13 +600,13 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
-      "id": "issta-2027-research-track",
+      "id": "issta-2027-research",
       "slug": "issta",
       "name": "ISSTA 2027",
-      "full_name": "International Symposium on Software Testing and Analysis",
+      "full_name": "ACM SIGSOFT International Symposium on Software Testing and Analysis",
       "category": "intl_conf",
       "url": "https://conf.researchr.org/home/issta-2027",
       "sub_fields": [
@@ -747,20 +623,20 @@
       "cycle": "",
       "is_rolling": false,
       "abstract_deadline_bjt": "2027-01-09T19:59:59+08:00",
-      "abstract_deadline_raw": "2027-01-08 23:59:59 (AoE)",
-      "full_deadline_bjt": "2027-01-12T19:59:00+08:00",
-      "full_deadline_raw": "['2027-01-11 23:59'] (AoE)",
+      "abstract_deadline_raw": "8 Jan 2027 (AoE)",
+      "full_deadline_bjt": "2027-01-12T19:59:59+08:00",
+      "full_deadline_raw": "11 Jan 2027 (AoE)",
       "deadline_tbd": false,
       "estimated_month": null,
       "time_estimated": false,
       "conference_date": "September 7-10, 2027",
       "place": "Singapore",
-      "comment": "Mandatory abstract deadline on January 8, 2027.",
-      "source": "se-deadlines",
+      "comment": "",
+      "source": "researchr",
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:12+08:00"
     },
     {
       "id": "ist-isa-2027-research-track",
@@ -792,7 +668,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "seams-jf-2027-research-track",
@@ -823,7 +699,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "techdebt-jf-2027-research-track",
@@ -854,7 +730,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "ease-2027-research",
@@ -888,7 +764,38 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:05:06+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:12+08:00"
+    },
+    {
+      "id": "ease-2027-research-track",
+      "slug": "ease",
+      "name": "EASE 2027",
+      "full_name": "International Conference on Evaluation and Assessment in Software Engineering - Research Papers",
+      "category": "intl_conf",
+      "url": "https://conf.researchr.org/track/ease-2027/ease-2027-papers",
+      "sub_fields": [
+        "软件工程"
+      ],
+      "rank": {},
+      "year": 2027,
+      "track": "Research Track",
+      "cycle": "",
+      "is_rolling": false,
+      "abstract_deadline_bjt": "2027-01-16T19:59:59+08:00",
+      "abstract_deadline_raw": "15 January 2027 (AoE)",
+      "full_deadline_bjt": "2027-01-23T19:59:59+08:00",
+      "full_deadline_raw": "22 January 2027 (AoE)",
+      "deadline_tbd": false,
+      "estimated_month": null,
+      "time_estimated": false,
+      "conference_date": "June 15 - 18, 2027",
+      "place": "Hanoi, Vietnam",
+      "comment": "Abstract submission deadline on January 15, 2027. All deadlines are AoE.",
+      "source": "researchr",
+      "default_subscribed": true,
+      "is_custom": false,
+      "parse_status": "ok",
+      "last_checked_bjt": "2027-01-01T04:05:12+08:00"
     },
     {
       "id": "icpc-jf-2027-research-track",
@@ -919,38 +826,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "ease-2027-research-track",
-      "slug": "ease",
-      "name": "EASE 2027",
-      "full_name": "International Conference on Evaluation and Assessment in Software Engineering - Research Papers",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/track/ease-2027/ease-2027-papers",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2027,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2027-01-23T19:59:00+08:00",
-      "full_deadline_raw": "['2027-01-22 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "June 15 - 18, 2027",
-      "place": "Hanoi, Vietnam",
-      "comment": "Abstract submission deadline on January 15, 2027. All deadlines are AoE.",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "ease-rp-2027-research-track",
@@ -981,7 +857,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "techdebt-it-2027-research-track",
@@ -1012,7 +888,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "fse-ip-2027-research-track",
@@ -1043,7 +919,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "fse-2027-research",
@@ -1079,7 +955,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:05:06+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:12+08:00"
     },
     {
       "id": "wikicfp-191552",
@@ -1110,7 +986,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "wikicfp-195227",
@@ -1141,7 +1017,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "fse-td-2027-research-track",
@@ -1172,7 +1048,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "chase-ds-2027-research-track",
@@ -1203,7 +1079,44 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
+    },
+    {
+      "id": "icst-2027-research",
+      "slug": "icst",
+      "name": "ICST 2027",
+      "full_name": "IEEE International Conference on Software Testing, Verification and Validation",
+      "category": "intl_conf",
+      "url": "https://conf.researchr.org/home/icst-2027",
+      "sub_fields": [
+        "软件工程",
+        "软件测试",
+        "程序分析与验证"
+      ],
+      "rank": {
+        "ccf": "C",
+        "core": "A",
+        "label": "测试顶会"
+      },
+      "year": 2027,
+      "track": "Research Track",
+      "cycle": "",
+      "is_rolling": false,
+      "abstract_deadline_bjt": "2027-01-29T19:59:59+08:00",
+      "abstract_deadline_raw": "28 Jan 2027 (AoE)",
+      "full_deadline_bjt": "2027-01-14T19:59:59+08:00",
+      "full_deadline_raw": "13 Jan 2027 (AoE)",
+      "deadline_tbd": false,
+      "estimated_month": "预计 2027年10~11月（参考往届）",
+      "time_estimated": false,
+      "conference_date": "May 17-21, 2027",
+      "place": "San Sebastian, Spain",
+      "comment": "",
+      "source": "researchr",
+      "default_subscribed": true,
+      "is_custom": false,
+      "parse_status": "ok",
+      "last_checked_bjt": "2027-01-01T04:05:12+08:00"
     },
     {
       "id": "fse-see-2027-research-track",
@@ -1234,7 +1147,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "secdev-2027-research-track",
@@ -1265,7 +1178,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icsme-ws-2027-research-track",
@@ -1296,7 +1209,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "esem-humanaise-seeait-2027-research-track",
@@ -1327,7 +1240,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "jss-saiads-2027-research-track",
@@ -1358,7 +1271,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "xp-ip-2027-research-track",
@@ -1389,7 +1302,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "xp-rpt-2027-research-track",
@@ -1420,7 +1333,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "compsac-2027-research",
@@ -1454,7 +1367,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:45+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:55+08:00"
     },
     {
       "id": "wikicfp-205097",
@@ -1486,7 +1399,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "hotos-2027-research",
@@ -1520,7 +1433,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:46+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:56+08:00"
     },
     {
       "id": "aee-2027-research-track",
@@ -1552,7 +1465,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "aiops-2027-research-track",
@@ -1583,7 +1496,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "aoci-2027-research-track",
@@ -1617,7 +1530,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "comgovai-2027-research-track",
@@ -1648,7 +1561,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "dise-2027-research-track",
@@ -1679,7 +1592,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "dse-2027-research-track",
@@ -1710,7 +1623,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "equals-2027-research-track",
@@ -1742,7 +1655,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "fase4games-2027-research-track",
@@ -1773,7 +1686,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "humanaise-2027-research-track",
@@ -1805,7 +1718,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "jaws-2027-research-track",
@@ -1836,7 +1749,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "linkeeos-2027-research-track",
@@ -1868,7 +1781,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "nextgen-spm-2027-research-track",
@@ -1900,7 +1813,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "rise-2027-research-track",
@@ -1932,7 +1845,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "rust-2027-research-track",
@@ -1965,7 +1878,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "seas-2027-research-track",
@@ -1997,7 +1910,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "ecoop-2027-research-c2",
@@ -2031,7 +1944,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:45+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:56+08:00"
     },
     {
       "id": "fse-ivr-2027-research-track",
@@ -2062,7 +1975,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icsme-2027-research-track",
@@ -2097,7 +2010,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icsme-2027-research",
@@ -2132,41 +2045,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:05:06+08:00"
-    },
-    {
-      "id": "re-2027-research",
-      "slug": "re",
-      "name": "RE 2027",
-      "full_name": "IEEE International Requirements Engineering Conference",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/RE-2027",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "A"
-      },
-      "year": 2027,
-      "track": "Research Track",
-      "cycle": "Research Papers",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2027-02-23T19:59:59+08:00",
-      "abstract_deadline_raw": "2027-02-22 23:59:59 (AoE)",
-      "full_deadline_bjt": "2027-03-02T19:59:59+08:00",
-      "full_deadline_raw": "2027-03-01 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "August 23-27, 2027",
-      "place": "Milan, Italy",
-      "comment": "Research Papers",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:52+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:12+08:00"
     },
     {
       "id": "fse-jf-2027-research-track",
@@ -2197,7 +2076,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icfp-2027-research",
@@ -2231,7 +2110,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:47+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:57+08:00"
     },
     {
       "id": "aiware-2027-research-track",
@@ -2262,7 +2141,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "csee-t-2027-research-track",
@@ -2293,7 +2172,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "fse-pos-2027-research-track",
@@ -2324,7 +2203,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "secdev-pra-2027-research-track",
@@ -2355,7 +2234,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "esem-secute-2027-research-track",
@@ -2387,7 +2266,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "ease-ip-2027-research-track",
@@ -2418,7 +2297,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "ease-rpt-2027-research-track",
@@ -2449,7 +2328,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "ease-sper-2027-research-track",
@@ -2480,7 +2359,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "ease-tut-2027-research-track",
@@ -2511,7 +2390,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "esem-prompt-se-2027-research-track",
@@ -2542,7 +2421,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "re-rp-2027-research-track",
@@ -2573,7 +2452,41 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
+    },
+    {
+      "id": "icws-2027-research",
+      "slug": "icws",
+      "name": "ICWS 2027",
+      "full_name": "IEEE International Conference on Web Services (Research Track)",
+      "category": "intl_conf",
+      "url": "https://services.conferences.computer.org/2027/icws-2027/",
+      "sub_fields": [
+        "软件工程"
+      ],
+      "rank": {
+        "ccf": "B",
+        "core": "A"
+      },
+      "year": 2027,
+      "track": "Research Track",
+      "cycle": "",
+      "is_rolling": false,
+      "abstract_deadline_bjt": null,
+      "abstract_deadline_raw": null,
+      "full_deadline_bjt": "2027-03-04T19:59:59+08:00",
+      "full_deadline_raw": "2027-03-03 23:59:59 (AoE)",
+      "deadline_tbd": false,
+      "estimated_month": null,
+      "time_estimated": false,
+      "conference_date": "July 5-9, 2027",
+      "place": "Abu Dhabi, UAE",
+      "comment": "",
+      "source": "ccfddl",
+      "default_subscribed": true,
+      "is_custom": false,
+      "parse_status": "ok",
+      "last_checked_bjt": "2027-01-01T04:04:58+08:00"
     },
     {
       "id": "ase-2027-research-track",
@@ -2609,7 +2522,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "ase-2027-research",
@@ -2645,7 +2558,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:05:06+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:12+08:00"
     },
     {
       "id": "ease-jf-2027-journal-first",
@@ -2676,7 +2589,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "ease-ds-2027-research-track",
@@ -2707,7 +2620,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "models-2027-research",
@@ -2728,20 +2641,54 @@
       "cycle": "",
       "is_rolling": false,
       "abstract_deadline_bjt": "2027-03-13T19:59:59+08:00",
-      "abstract_deadline_raw": "2027-03-12 23:59:59 (AoE)",
+      "abstract_deadline_raw": "12 Mar 2027 (AoE)",
       "full_deadline_bjt": "2027-03-20T19:59:59+08:00",
-      "full_deadline_raw": "2027-03-19 23:59:59 (AoE)",
+      "full_deadline_raw": "19 Mar 2027 (AoE)",
       "deadline_tbd": false,
       "estimated_month": null,
       "time_estimated": false,
       "conference_date": "TBD",
       "place": "Budapest, Hungary",
       "comment": "",
-      "source": "ccfddl",
+      "source": "researchr",
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:50+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:12+08:00"
+    },
+    {
+      "id": "re-2027-research",
+      "slug": "re",
+      "name": "RE 2027",
+      "full_name": "IEEE International Requirements Engineering Conference",
+      "category": "intl_conf",
+      "url": "https://conf.researchr.org/home/RE-2027",
+      "sub_fields": [
+        "软件工程"
+      ],
+      "rank": {
+        "ccf": "B",
+        "core": "A"
+      },
+      "year": 2027,
+      "track": "Research Track",
+      "cycle": "Research Papers",
+      "is_rolling": false,
+      "abstract_deadline_bjt": "2027-03-13T19:59:59+08:00",
+      "abstract_deadline_raw": "12 Mar 2027 (AoE)",
+      "full_deadline_bjt": "2027-02-23T19:59:59+08:00",
+      "full_deadline_raw": "22 Feb 2027 (AoE)",
+      "deadline_tbd": false,
+      "estimated_month": null,
+      "time_estimated": false,
+      "conference_date": "August 23-27, 2027",
+      "place": "Milan, Italy",
+      "comment": "Research Papers",
+      "source": "researchr",
+      "default_subscribed": true,
+      "is_custom": false,
+      "parse_status": "ok",
+      "last_checked_bjt": "2027-01-01T04:05:12+08:00"
     },
     {
       "id": "ease-aid-2027-research-track",
@@ -2772,13 +2719,13 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "ease-pv-2027-research-track",
       "slug": "ease-pv",
       "name": "EASE-PV 2027",
-      "full_name": "The International Conference on Evaluation and Assessment in Software Engineering (EASE) - Posters and Vision",
+      "full_name": "International Conference on Evaluation and Assessment in Software Engineering - Posters and Vision",
       "category": "intl_conf",
       "url": "https://conf.researchr.org/track/ease-2027/ease-2027-posters-and-vision",
       "sub_fields": [
@@ -2791,19 +2738,19 @@
       "is_rolling": false,
       "abstract_deadline_bjt": null,
       "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2027-03-17T19:59:00+08:00",
-      "full_deadline_raw": "['2027-03-16 23:59'] (AoE)",
+      "full_deadline_bjt": "2027-03-17T19:59:59+08:00",
+      "full_deadline_raw": "16 Mar 2027 (AoE)",
       "deadline_tbd": false,
       "estimated_month": null,
       "time_estimated": false,
-      "conference_date": "June 15 - June 18, 2027",
+      "conference_date": "June 15 - 18, 2027",
       "place": "Hanoi, Vietnam",
-      "comment": "",
-      "source": "se-deadlines",
+      "comment": "Submission deadline for both posters and vision papers. All deadlines are AoE.",
+      "source": "researchr",
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:12+08:00"
     },
     {
       "id": "re-iip-2027-research-track",
@@ -2834,7 +2781,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "re-next-2027-research-track",
@@ -2865,7 +2812,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "ist-agentic-arch-2027-research-track",
@@ -2897,7 +2844,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "fse-comp-2027-research-track",
@@ -2928,7 +2875,42 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
+    },
+    {
+      "id": "qrs-2027-research",
+      "slug": "qrs",
+      "name": "QRS 2027",
+      "full_name": "IEEE International Conference on Software Quality, Reliability and Security",
+      "category": "intl_conf",
+      "url": "https://qrs27.techconf.org/",
+      "sub_fields": [
+        "软件工程",
+        "软件测试"
+      ],
+      "rank": {
+        "ccf": "C",
+        "core": "C"
+      },
+      "year": 2027,
+      "track": "Research Track",
+      "cycle": "",
+      "is_rolling": false,
+      "abstract_deadline_bjt": "2027-04-07T19:59:59+08:00",
+      "abstract_deadline_raw": "2027-04-06 23:59:59 (AoE)",
+      "full_deadline_bjt": "2027-04-21T19:59:59+08:00",
+      "full_deadline_raw": "2027-04-20 23:59:59 (AoE)",
+      "deadline_tbd": false,
+      "estimated_month": "预计 2027年3~4月（参考往届）",
+      "time_estimated": false,
+      "conference_date": "July 20-22, 2027",
+      "place": "Paris, France",
+      "comment": "",
+      "source": "ccfddl",
+      "default_subscribed": true,
+      "is_custom": false,
+      "parse_status": "ok",
+      "last_checked_bjt": "2027-01-01T04:05:00+08:00"
     },
     {
       "id": "oopsla-2027-research-c2",
@@ -2963,15 +2945,15 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:51+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:59+08:00"
     },
     {
-      "id": "issre-2027-research-track",
+      "id": "issre-2027-research",
       "slug": "issre",
       "name": "ISSRE 2027",
-      "full_name": "International Symposium on Software Reliability Engineering - Research Track",
+      "full_name": "International Symposium on Software Reliability Engineering",
       "category": "intl_conf",
-      "url": "https://conf.researchr.org/track/issre-2027/issre-2027-papers",
+      "url": "https://conf.researchr.org/home/issre-2027",
       "sub_fields": [
         "软件工程",
         "软件测试"
@@ -2985,20 +2967,20 @@
       "cycle": "",
       "is_rolling": false,
       "abstract_deadline_bjt": "2027-04-10T19:59:59+08:00",
-      "abstract_deadline_raw": "2027-04-09 23:59:59 (AoE)",
-      "full_deadline_bjt": "2027-04-17T19:59:00+08:00",
-      "full_deadline_raw": "['2027-04-16 23:59'] (AoE)",
+      "abstract_deadline_raw": "9 Apr 2027 (AoE)",
+      "full_deadline_bjt": "2027-04-17T19:59:59+08:00",
+      "full_deadline_raw": "16 Apr 2027 (AoE)",
       "deadline_tbd": false,
       "estimated_month": null,
       "time_estimated": false,
-      "conference_date": "October 19 - 22, 2027",
-      "place": "Macau, China",
-      "comment": "Mandatory abstract deadline on April 9 2027.",
-      "source": "se-deadlines",
+      "conference_date": "October 19-22, 2027",
+      "place": "Taipa, Macao SAR, China",
+      "comment": "",
+      "source": "researchr",
       "default_subscribed": true,
       "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "parse_status": "estimated",
+      "last_checked_bjt": "2027-01-01T04:05:12+08:00"
     },
     {
       "id": "re-jf-2027-journal-first",
@@ -3029,7 +3011,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "re-tut-2027-research-track",
@@ -3060,7 +3042,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "secdev-pos-2027-research-track",
@@ -3091,7 +3073,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icsme-rrt-2027-research-track",
@@ -3122,7 +3104,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "middleware-2027-research-c2",
@@ -3156,7 +3138,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:50+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:59+08:00"
     },
     {
       "id": "icsme-pos-2027-research-track",
@@ -3187,7 +3169,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "jss-rtase-2027-research-track",
@@ -3218,7 +3200,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "re-ds-2027-research-track",
@@ -3249,7 +3231,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "re-ptd-2027-research-track",
@@ -3280,7 +3262,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "re-art-2027-research-track",
@@ -3311,7 +3293,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "re-odi-2027-research-track",
@@ -3342,7 +3324,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "wikicfp-204444",
@@ -3373,7 +3355,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icse-2028-research-track",
@@ -3409,7 +3391,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "issre-jf-2027-journal-first",
@@ -3441,7 +3423,131 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
+    },
+    {
+      "id": "wikicfp-204229",
+      "slug": "cata-2027",
+      "name": "CATA 2027",
+      "full_name": "ISCA 42nd International Conference on Computers and Their Applications",
+      "category": "intl_conf",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204229&copyownerid=66802",
+      "sub_fields": [
+        "软件工程"
+      ],
+      "rank": {},
+      "year": 2027,
+      "track": "CFP",
+      "cycle": "",
+      "is_rolling": false,
+      "abstract_deadline_bjt": null,
+      "abstract_deadline_raw": null,
+      "full_deadline_bjt": "2026-12-31T19:59:59+08:00",
+      "full_deadline_raw": "Dec 30, 2026 (AoE)",
+      "deadline_tbd": false,
+      "estimated_month": null,
+      "time_estimated": true,
+      "conference_date": "Mar 22, 2027 - Mar 23, 2027",
+      "place": "New Orleans, Louisiana, USA",
+      "comment": "来自 WikiCFP 征稿聚合（建议点击官网核对精确时刻）",
+      "source": "wikicfp",
+      "default_subscribed": false,
+      "is_custom": false,
+      "parse_status": "ok",
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
+    },
+    {
+      "id": "wikicfp-195317",
+      "slug": "icccs-2027",
+      "name": "ICCCS 2027",
+      "full_name": "IEEE--2027 12th International Conference on Computer and Communication Systems (ICCCS 2027)",
+      "category": "intl_conf",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195317&copyownerid=13881",
+      "sub_fields": [
+        "软件工程"
+      ],
+      "rank": {},
+      "year": 2027,
+      "track": "CFP",
+      "cycle": "",
+      "is_rolling": false,
+      "abstract_deadline_bjt": null,
+      "abstract_deadline_raw": null,
+      "full_deadline_bjt": "2026-12-31T19:59:59+08:00",
+      "full_deadline_raw": "Dec 30, 2026 (AoE)",
+      "deadline_tbd": false,
+      "estimated_month": null,
+      "time_estimated": true,
+      "conference_date": "Apr 16, 2027 - Apr 19, 2027",
+      "place": "Shenzhen, China",
+      "comment": "来自 WikiCFP 征稿聚合（建议点击官网核对精确时刻）",
+      "source": "wikicfp",
+      "default_subscribed": false,
+      "is_custom": false,
+      "parse_status": "ok",
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
+    },
+    {
+      "id": "wikicfp-194961",
+      "slug": "icict-2027",
+      "name": "ICICT 2027",
+      "full_name": "Springer--2027 The 10th International Conference on Information and Computer Technologies (ICICT 2027)",
+      "category": "intl_conf",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194961&copyownerid=13881",
+      "sub_fields": [
+        "软件工程"
+      ],
+      "rank": {},
+      "year": 2027,
+      "track": "CFP",
+      "cycle": "",
+      "is_rolling": false,
+      "abstract_deadline_bjt": null,
+      "abstract_deadline_raw": null,
+      "full_deadline_bjt": "2026-12-31T19:59:59+08:00",
+      "full_deadline_raw": "Dec 30, 2026 (AoE)",
+      "deadline_tbd": false,
+      "estimated_month": null,
+      "time_estimated": true,
+      "conference_date": "Mar 10, 2027 - Mar 12, 2027",
+      "place": "Hawaii-Honolulu, USA",
+      "comment": "来自 WikiCFP 征稿聚合（建议点击官网核对精确时刻）",
+      "source": "wikicfp",
+      "default_subscribed": false,
+      "is_custom": false,
+      "parse_status": "ok",
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
+    },
+    {
+      "id": "wikicfp-195434",
+      "slug": "ieee-mlcc-2027",
+      "name": "IEEE MLCC 2027",
+      "full_name": "IEEE--2027 International Conference on Machine Learning and Cognitive Computing (MLCC 2027)",
+      "category": "intl_conf",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195434&copyownerid=13881",
+      "sub_fields": [
+        "软件工程"
+      ],
+      "rank": {},
+      "year": 2027,
+      "track": "CFP",
+      "cycle": "",
+      "is_rolling": false,
+      "abstract_deadline_bjt": null,
+      "abstract_deadline_raw": null,
+      "full_deadline_bjt": "2026-12-31T19:59:59+08:00",
+      "full_deadline_raw": "Dec 30, 2026 (AoE)",
+      "deadline_tbd": false,
+      "estimated_month": null,
+      "time_estimated": true,
+      "conference_date": "Apr 24, 2027 - Apr 26, 2027",
+      "place": "Chongqing, China",
+      "comment": "来自 WikiCFP 征稿聚合（建议点击官网核对精确时刻）",
+      "source": "wikicfp",
+      "default_subscribed": false,
+      "is_custom": false,
+      "parse_status": "ok",
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "msr-mc-2027-research-track",
@@ -3472,7 +3578,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "msr-it-2027-research-track",
@@ -3503,39 +3609,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "jss-ast-2026-research-track",
-      "slug": "jss-ast",
-      "name": "JSS-AST 2026",
-      "full_name": "Journal of Systems and Software - Bridging AI, Automation, and Sustainability in Software Testing (AST 2026 Selected Papers)",
-      "category": "intl_conf",
-      "url": "https://www.sciencedirect.com/special-issue/333679/bridging-ai-automation-and-sustainability-in-software-testing-ast-2026-selected-papers",
-      "sub_fields": [
-        "软件工程",
-        "软件测试"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-12-16T19:59:00+08:00",
-      "full_deadline_raw": "['2026-12-15 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "",
-      "place": "",
-      "comment": "",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "ispass-2027-research",
@@ -3569,7 +3643,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:49+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:58+08:00"
     },
     {
       "id": "saner-jft-2027-research-track",
@@ -3600,7 +3674,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "seams-at-2027-research-track",
@@ -3631,7 +3705,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "cc-2027-research",
@@ -3665,7 +3739,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:05:06+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:12+08:00"
     },
     {
       "id": "osdi-2027-research",
@@ -3699,7 +3773,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:51+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:00+08:00"
     },
     {
       "id": "middleware-2027-research-c1",
@@ -3733,7 +3807,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:50+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:59+08:00"
     },
     {
       "id": "q-se-2027-research-track",
@@ -3764,7 +3838,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icpc-era-2027-research-track",
@@ -3795,7 +3869,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "iwsib-2027-research-track",
@@ -3826,7 +3900,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "ecoop-2027-research-c1",
@@ -3860,7 +3934,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:45+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:56+08:00"
     },
     {
       "id": "icpc-rene-2027-research-track",
@@ -3891,7 +3965,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "forge-db-2027-research-track",
@@ -3923,7 +3997,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icse-ds-2027-research-track",
@@ -3954,7 +4028,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "agent-2027-research-track",
@@ -3985,7 +4059,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "aiperf-2027-research-track",
@@ -4017,7 +4091,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "amplify-2027-research-track",
@@ -4048,7 +4122,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "case2space-2027-research-track",
@@ -4079,7 +4153,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "chainsec-2027-research-track",
@@ -4110,7 +4184,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "dtwise-2027-research-track",
@@ -4141,7 +4215,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "designing-2027-research-track",
@@ -4172,7 +4246,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "encycris-2027-research-track",
@@ -4203,7 +4277,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "greens-2027-research-track",
@@ -4234,7 +4308,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "hugs-2027-research-track",
@@ -4265,7 +4339,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icse-ict-2027-research-track",
@@ -4296,7 +4370,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icse-src-2027-research-track",
@@ -4327,7 +4401,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "ide-2027-research-track",
@@ -4358,7 +4432,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "llm4code-2027-research-track",
@@ -4389,7 +4463,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "mo2re-2027-research-track",
@@ -4420,7 +4494,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "msr-rr-2027-research-track",
@@ -4451,7 +4525,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "nlbse-2027-research-track",
@@ -4482,7 +4556,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "raise-2027-research-track",
@@ -4513,7 +4587,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "recode-2027-research-track",
@@ -4544,7 +4618,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "serp4iot-2027-research-track",
@@ -4575,7 +4649,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "sers-2027-research-track",
@@ -4606,7 +4680,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "sesos-2027-research-track",
@@ -4637,7 +4711,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "swebok-2027-research-track",
@@ -4668,7 +4742,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "trustedsoftwair-2027-research-track",
@@ -4699,7 +4773,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "uise-2027-research-track",
@@ -4730,7 +4804,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "wsese-2027-research-track",
@@ -4761,7 +4835,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "pldi-2027-research",
@@ -4795,7 +4869,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:51+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:00+08:00"
     },
     {
       "id": "refsq-rt-2027-research-track",
@@ -4827,7 +4901,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "msr-dt-2027-research-track",
@@ -4858,7 +4932,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "agentverify-2027-research-track",
@@ -4891,7 +4965,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "cain-it-2027-research-track",
@@ -4922,7 +4996,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "formalise-2027-research-track",
@@ -4953,7 +5027,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "saner-rr-2027-research-track",
@@ -4984,7 +5058,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "refsq-2027-research",
@@ -5019,7 +5093,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:52+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:00+08:00"
     },
     {
       "id": "caise-2027-research",
@@ -5053,44 +5127,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:44+08:00"
-    },
-    {
-      "id": "icst-2027-research",
-      "slug": "icst",
-      "name": "ICST 2027",
-      "full_name": "IEEE International Conference on Software Testing, Verification and Validation",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/icst-2027",
-      "sub_fields": [
-        "软件工程",
-        "软件测试",
-        "程序分析与验证"
-      ],
-      "rank": {
-        "ccf": "C",
-        "core": "A",
-        "label": "测试顶会"
-      },
-      "year": 2027,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-11-03T19:59:59+08:00",
-      "full_deadline_raw": "2026-11-02 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": "预计 2027年10~11月（参考往届）",
-      "time_estimated": false,
-      "conference_date": "May 17-21, 2027",
-      "place": "San Sebastian, Spain",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:49+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:55+08:00"
     },
     {
       "id": "wikicfp-203938",
@@ -5123,7 +5160,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "wikicfp-199950",
@@ -5155,7 +5192,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "ast-2027-research-track",
@@ -5190,7 +5227,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "cain-2027-research-track",
@@ -5221,7 +5258,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "forge-2027-research-track",
@@ -5253,7 +5290,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icse-jf-2027-journal-first",
@@ -5284,7 +5321,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icpc-2027-research-track",
@@ -5318,7 +5355,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "techdebt-2027-research-track",
@@ -5349,7 +5386,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icse-chase-2027-research",
@@ -5383,7 +5420,38 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:47+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:57+08:00"
+    },
+    {
+      "id": "icse-seip-2027-research-track",
+      "slug": "icse-seip",
+      "name": "ICSE-SEIP 2027",
+      "full_name": "International Conference on Software Engineering - Software Engineering in Practice",
+      "category": "intl_conf",
+      "url": "https://conf.researchr.org/track/icse-2027/icse-2027-seip",
+      "sub_fields": [
+        "软件工程"
+      ],
+      "rank": {},
+      "year": 2027,
+      "track": "Research Track",
+      "cycle": "",
+      "is_rolling": false,
+      "abstract_deadline_bjt": null,
+      "abstract_deadline_raw": null,
+      "full_deadline_bjt": "2026-10-24T19:59:59+08:00",
+      "full_deadline_raw": "23 Oct 2026 (AoE)",
+      "deadline_tbd": false,
+      "estimated_month": null,
+      "time_estimated": false,
+      "conference_date": "April 25 - May 1, 2027",
+      "place": "Dublin, Ireland",
+      "comment": "",
+      "source": "researchr",
+      "default_subscribed": true,
+      "is_custom": false,
+      "parse_status": "ok",
+      "last_checked_bjt": "2027-01-01T04:05:12+08:00"
     },
     {
       "id": "pepm-2027-research",
@@ -5416,7 +5484,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:51+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:00+08:00"
     },
     {
       "id": "chase-2027-research-track",
@@ -5447,7 +5515,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icse-nier-2027-research-track",
@@ -5478,7 +5546,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icse-seet-2027-research-track",
@@ -5509,38 +5577,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "icse-seip-2027-research-track",
-      "slug": "icse-seip",
-      "name": "ICSE-SEIP 2027",
-      "full_name": "International Conference on Software Engineering - Software Engineering in Practice",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/track/icse-2027/icse-2027-seip",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2027,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-10-24T19:59:00+08:00",
-      "full_deadline_raw": "['2026-10-23 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "April 25 - May 1, 2027",
-      "place": "Dublin, Ireland",
-      "comment": "",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icse-seis-2027-research-track",
@@ -5571,7 +5608,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icse-t-tb-2027-research-track",
@@ -5602,7 +5639,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icse-tdt-2027-research-track",
@@ -5633,7 +5670,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "saner-era-2027-research-track",
@@ -5664,7 +5701,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "saner-it-2027-research-track",
@@ -5695,7 +5732,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "saner-rene-2027-research-track",
@@ -5726,7 +5763,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "saner-sp-pt-2027-research-track",
@@ -5757,7 +5794,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "saner-tdt-2027-research-track",
@@ -5788,7 +5825,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "seams-2027-research-track",
@@ -5819,7 +5856,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "msr-2027-research-track",
@@ -5854,7 +5891,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "etaps-2027-research-c2",
@@ -5888,7 +5925,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:46+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:56+08:00"
     },
     {
       "id": "oopsla-2027-research-c1",
@@ -5923,7 +5960,42 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:51+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:59+08:00"
+    },
+    {
+      "id": "vmcai-2027-research-c1",
+      "slug": "vmcai",
+      "name": "VMCAI 2027 (Paper Registration)",
+      "full_name": "International Conference on Verification, Model Checking, and Abstract Interpretation",
+      "category": "intl_conf",
+      "url": "https://conf.researchr.org/home/VMCAI-2027",
+      "sub_fields": [
+        "软件测试",
+        "程序分析与验证"
+      ],
+      "rank": {
+        "ccf": "B",
+        "core": "B"
+      },
+      "year": 2027,
+      "track": "Research Track",
+      "cycle": "Paper Registration",
+      "is_rolling": false,
+      "abstract_deadline_bjt": null,
+      "abstract_deadline_raw": null,
+      "full_deadline_bjt": "2026-10-01T19:59:59+08:00",
+      "full_deadline_raw": "30 Sep 2026 (AoE)",
+      "deadline_tbd": false,
+      "estimated_month": null,
+      "time_estimated": false,
+      "conference_date": "January 11-12, 2027",
+      "place": "Mexico City, Mexico",
+      "comment": "Paper Registration",
+      "source": "researchr",
+      "default_subscribed": true,
+      "is_custom": false,
+      "parse_status": "ok",
+      "last_checked_bjt": "2027-01-01T04:05:12+08:00"
     },
     {
       "id": "vmcai-2027-research-c2",
@@ -5958,7 +6030,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:55+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "saner-2027-research-track",
@@ -5993,42 +6065,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "vmcai-2027-research-c1",
-      "slug": "vmcai",
-      "name": "VMCAI 2027 (Paper Registration)",
-      "full_name": "International Conference on Verification, Model Checking, and Abstract Interpretation",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/VMCAI-2027",
-      "sub_fields": [
-        "软件测试",
-        "程序分析与验证"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "B"
-      },
-      "year": 2027,
-      "track": "Research Track",
-      "cycle": "Paper Registration",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-09-24T19:59:59+08:00",
-      "full_deadline_raw": "2026-09-23 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "January 11-12, 2027",
-      "place": "Mexico City, Mexico",
-      "comment": "Paper Registration",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:55+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "saner-2027-research",
@@ -6051,19 +6088,19 @@
       "is_rolling": false,
       "abstract_deadline_bjt": "2026-09-22T19:59:59+08:00",
       "abstract_deadline_raw": "2026-09-21 23:59:59 (AoE)",
-      "full_deadline_bjt": "2026-09-26T19:59:59+08:00",
-      "full_deadline_raw": "2026-09-25 23:59:59 (AoE)",
+      "full_deadline_bjt": "2026-09-11T19:59:59+08:00",
+      "full_deadline_raw": "10 Sep 2026 (AoE)",
       "deadline_tbd": false,
       "estimated_month": "预计 2027年9月（参考往届）",
       "time_estimated": false,
       "conference_date": "March 10-12, 2027",
       "place": "Richmond, Virginia, United States",
       "comment": "Research Track Paper submission deadline",
-      "source": "ccfddl",
+      "source": "researchr",
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:53+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:12+08:00"
     },
     {
       "id": "wikicfp-202523",
@@ -6095,458 +6132,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "tosem-humanai-2026-research-track",
-      "slug": "tosem-humanai",
-      "name": "TOSEM-HUMANAI 2026",
-      "full_name": "ACM Transactions on Software Engineering and Methodology - Human AI Collaboration in Software Engineering",
-      "category": "intl_conf",
-      "url": "https://dl.acm.org/journal/tosem/human-ai-collaboration-software-engineering",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-09-02T19:59:00+08:00",
-      "full_deadline_raw": "['2026-09-01 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "",
-      "place": "",
-      "comment": "",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "aism-2026-research-track",
-      "slug": "aism",
-      "name": "AISM 2026",
-      "full_name": "AI for Software Modernization",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/ase-2026/aism-2026",
-      "sub_fields": [
-        "软件工程",
-        "AI4SE"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-08-08T19:59:00+08:00",
-      "full_deadline_raw": "['2026-08-07 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 12 - October 16, 2026 with ASE 2026",
-      "place": "Munich, Germany",
-      "comment": "",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "icsob-2026-research-track",
-      "slug": "icsob",
-      "name": "ICSOB 2026",
-      "full_name": "International Conference on Software Business",
-      "category": "intl_conf",
-      "url": "https://icsob2026.github.io/",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-08-04T19:59:00+08:00",
-      "full_deadline_raw": "['2026-08-03 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 26-28, 2026",
-      "place": "Gothenburg, Sweden",
-      "comment": "",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "rase-2026-research-track",
-      "slug": "rase",
-      "name": "RASE 2026",
-      "full_name": "Reliable and trustworthy Automated Software Engineering",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/ase-2026/rase-2026",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-07-25T19:59:00+08:00",
-      "full_deadline_raw": "['2026-07-24 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 12 - October 16, 2026",
-      "place": "Munich, Germany",
-      "comment": "",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "ase-src-2026-research-track",
-      "slug": "ase-src",
-      "name": "ASE-SRC 2026",
-      "full_name": "International Conference on Automated Software Engineering (ASE) - Student Research Competition",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/track/ase-2026/ase-2026-student-research-competition",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-07-24T19:59:00+08:00",
-      "full_deadline_raw": "['2026-07-23 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 12 - October 16, 2026",
-      "place": "Munich, Germany",
-      "comment": "",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "issre-dos-2026-research-track",
-      "slug": "issre-dos",
-      "name": "ISSRE-DOS 2026",
-      "full_name": "International Symposium on Software Reliability Engineering - Doctoral Symposium",
-      "category": "intl_conf",
-      "url": "https://cyprusconferences.org/issre2026/cfp-doctoral-symposium/",
-      "sub_fields": [
-        "软件工程",
-        "软件测试"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-07-23T19:59:00+08:00",
-      "full_deadline_raw": "['2026-07-22 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 20 - 23, 2026",
-      "place": "Limassol, Cyprus",
-      "comment": "",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "mas-gain-2026-research-track",
-      "slug": "mas-gain",
-      "name": "MAS-GAIN 2026",
-      "full_name": "International Workshop on Multi-Agent Systems using Generative Artificial INtelligence for Automated Software Engineering",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/ase-2026/mas-gain-2026",
-      "sub_fields": [
-        "软件工程",
-        "AI4SE"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-07-23T19:59:00+08:00",
-      "full_deadline_raw": "['2026-07-22 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 12 - October 16, 2026 with ASE 2026",
-      "place": "Munich, Germany",
-      "comment": "Abstract deadline on July 17, 2026.",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "iceccs-2026-research",
-      "slug": "iceccs",
-      "name": "ICECCS 2026",
-      "full_name": "International Conference on Engineering of Complex Computer Systems",
-      "category": "intl_conf",
-      "url": "https://formal-analysis.com/iceccs/2026/",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "C",
-        "core": "B"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2026-07-21T19:59:59+08:00",
-      "abstract_deadline_raw": "2026-07-20 23:59:59 (AoE)",
-      "full_deadline_bjt": "2026-07-21T19:59:59+08:00",
-      "full_deadline_raw": "2026-07-20 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "November 23-24, 2026",
-      "place": "Brisbane, Australia",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": false,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:47+08:00"
-    },
-    {
-      "id": "issre-j1c2-2026-research-track",
-      "slug": "issre-j1c2",
-      "name": "ISSRE-J1C2 2026",
-      "full_name": "International Symposium on Software Reliability Engineering - Journal First, Conference Second",
-      "category": "intl_conf",
-      "url": "https://cyprusconferences.org/issre2026/cfp-j1c2/",
-      "sub_fields": [
-        "软件工程",
-        "软件测试"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-07-21T19:59:00+08:00",
-      "full_deadline_raw": "['2026-07-20 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 20 - 23, 2026",
-      "place": "Limassol, Cyprus",
-      "comment": "",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "scored-2026-research-track",
-      "slug": "scored",
-      "name": "SCORED 2026",
-      "full_name": "Conference on Software Supply Chain Offensive Research and Ecosystem Defenses",
-      "category": "intl_conf",
-      "url": "https://scored.dev/",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-07-20T19:59:00+08:00",
-      "full_deadline_raw": "['2026-07-19 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 6, 2026 with OpenSSF Community Day 2026",
-      "place": "Prague, Czechia",
-      "comment": "",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "asyde-2026-research-track",
-      "slug": "asyde",
-      "name": "ASYDE 2026",
-      "full_name": "International Workshop on Automated and verifiable Software sYstem DEvelopment",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/ase-2026/asyde-2026",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-07-18T19:59:00+08:00",
-      "full_deadline_raw": "['2026-07-17 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 12 - October 16, 2026 with ASE 2026",
-      "place": "Munich, Germany",
-      "comment": "Abstract deadline on July 10, 2026.",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "apsec-2026-research",
-      "slug": "apsec",
-      "name": "APSEC 2026",
-      "full_name": "Asia-Pacific Software Engineering Conference",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/apsec-2026",
-      "sub_fields": [
-        "软件工程",
-        "软件测试"
-      ],
-      "rank": {
-        "ccf": "C",
-        "core": "C"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "Optional abstract",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2026-07-14T19:59:59+08:00",
-      "abstract_deadline_raw": "2026-07-13 23:59:59 (AoE)",
-      "full_deadline_bjt": "2026-07-21T19:59:59+08:00",
-      "full_deadline_raw": "2026-07-20 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": "预计 2027年6~7月（参考往届）",
-      "time_estimated": false,
-      "conference_date": "December 7-10, 2026",
-      "place": "Bali, Indonesia",
-      "comment": "Optional abstract",
-      "source": "ccfddl",
-      "default_subscribed": false,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:44+08:00"
-    },
-    {
-      "id": "apsec-2026-research-track",
-      "slug": "apsec",
-      "name": "APSEC 2026",
-      "full_name": "Asia-Pacific Software Engineering Conference",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/apsec-2026",
-      "sub_fields": [
-        "软件工程",
-        "软件测试"
-      ],
-      "rank": {
-        "ccf": "C"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-07-14T19:59:00+08:00",
-      "full_deadline_raw": "['2026-07-13 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": "预计 2027年6~7月（参考往届）",
-      "time_estimated": false,
-      "conference_date": "December 7-10, 2026",
-      "place": "Bali, Indonesia",
-      "comment": "Abstract deadline on July 6, 2026.",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "icsoc-2026-research-c2",
-      "slug": "icsoc",
-      "name": "ICSOC 2026 (Regular round)",
-      "full_name": "International Conference on Service Oriented Computing",
-      "category": "intl_conf",
-      "url": "https://icsoc2026.it.p.lodz.pl/",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "A"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "Regular round",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2026-07-13T19:59:59+08:00",
-      "abstract_deadline_raw": "2026-07-12 23:59:59 (AoE)",
-      "full_deadline_bjt": "2026-07-20T19:59:59+08:00",
-      "full_deadline_raw": "2026-07-19 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "December 1-4, 2026",
-      "place": "Lodz, Poland",
-      "comment": "Regular round",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:48+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "popl-2027-research",
@@ -6580,100 +6166,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:51+08:00"
-    },
-    {
-      "id": "fta-2026-research-track",
-      "slug": "fta",
-      "name": "FTA 2026",
-      "full_name": "International Workshop on Firmware Testing and Analysis",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/splash-issta-2026/fta-2026",
-      "sub_fields": [
-        "软件测试"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-07-07T19:59:00+08:00",
-      "full_deadline_raw": "['2026-07-06 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 5, 2026",
-      "place": "Oakland, California, United States",
-      "comment": "",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "esem-idoese-2026-research-track",
-      "slug": "esem-idoese",
-      "name": "ESEM-IDoESE 2026",
-      "full_name": "International Doctoral Symposium on Empirical Software Engineering",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/track/eseiw-2026/eseiw-2026-idoese---doctoral-symposium",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-07-04T19:59:00+08:00",
-      "full_deadline_raw": "['2026-07-03 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 4 - October 9, 2026",
-      "place": "München, Germany",
-      "comment": "",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "esem-jfp-2026-journal-first",
-      "slug": "esem-jfp",
-      "name": "ESEM-JFP 2026",
-      "full_name": "International Symposium on Empirical Software Engineering and Measurement - Journal-First Papers",
-      "category": "intl_journal_si",
-      "url": "https://conf.researchr.org/track/eseiw-2026/eseiw-2026-esem---journal-first-track",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Journal-First",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-07-02T19:59:00+08:00",
-      "full_deadline_raw": "['2026-07-01 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 4 - October 9, 2026",
-      "place": "München, Germany",
-      "comment": "",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:00+08:00"
     },
     {
       "id": "icse-2027-research",
@@ -6709,241 +6202,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:05:06+08:00"
-    },
-    {
-      "id": "aplas-2026-research",
-      "slug": "aplas",
-      "name": "APLAS 2026",
-      "full_name": "Asian Symposium on Programming Languages and Systems",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/track/aplas-atva-2026/aplas-2026",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "C",
-        "core": "B"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-06-23T19:59:59+08:00",
-      "full_deadline_raw": "22 Jun 2026 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "December 1-4, 2026",
-      "place": "Hong Kong SAR, China",
-      "comment": "",
-      "source": "researchr",
-      "default_subscribed": false,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:05:06+08:00"
-    },
-    {
-      "id": "icfem-2026-research",
-      "slug": "icfem",
-      "name": "ICFEM 2026",
-      "full_name": "International Conference on Formal Engineering Methods",
-      "category": "intl_conf",
-      "url": "https://icfem2026.github.io/",
-      "sub_fields": [
-        "程序分析与验证"
-      ],
-      "rank": {
-        "ccf": "C",
-        "core": "C"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2026-06-23T19:59:59+08:00",
-      "abstract_deadline_raw": "2026-06-22 23:59:59 (AoE)",
-      "full_deadline_bjt": "2026-06-23T19:59:59+08:00",
-      "full_deadline_raw": "2026-06-22 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "November 18-20, 2026",
-      "place": "Southampton, UK",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": false,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:47+08:00"
-    },
-    {
-      "id": "rv-2026-research",
-      "slug": "rv",
-      "name": "RV 2026",
-      "full_name": "International Conference on Runtime Verification",
-      "category": "intl_conf",
-      "url": "https://rv2026.smithengineering.queensu.ca/",
-      "sub_fields": [
-        "软件测试",
-        "程序分析与验证"
-      ],
-      "rank": {
-        "ccf": "C",
-        "core": "B"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-06-17T19:59:59+08:00",
-      "full_deadline_raw": "2026-06-16 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 6-9, 2026",
-      "place": "Kingston, Canada",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": false,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:52+08:00"
-    },
-    {
-      "id": "issre-fa-2026-research-track",
-      "slug": "issre-fa",
-      "name": "ISSRE-FA 2026",
-      "full_name": "International Symposium on Software Reliability Engineering - Fast Abstracts",
-      "category": "intl_conf",
-      "url": "https://cyprusconferences.org/issre2026/industry-track/",
-      "sub_fields": [
-        "软件工程",
-        "软件测试"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-06-16T19:59:00+08:00",
-      "full_deadline_raw": "['2026-06-15 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 20 - 23, 2026",
-      "place": "Limassol, Cyprus",
-      "comment": "",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "scam-2026-research",
-      "slug": "scam",
-      "name": "SCAM 2026",
-      "full_name": "IEEE International Working Conference on Source Code Analysis and Manipulation",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/scam-2026",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "C",
-        "core": "C"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-06-12T19:59:59+08:00",
-      "full_deadline_raw": "2026-06-11 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "September 14-15, 2026",
-      "place": "Benevento, Italy",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": false,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:53+08:00"
-    },
-    {
-      "id": "middleware-2026-research-c2",
-      "slug": "middleware",
-      "name": "Middleware 2026 (Round 2)",
-      "full_name": "International Middleware Conference",
-      "category": "intl_conf",
-      "url": "https://middleware-conf.github.io/2026/",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "A"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "Round 2",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2026-05-30T19:59:59+08:00",
-      "abstract_deadline_raw": "2026-05-29 23:59:59 (AoE)",
-      "full_deadline_bjt": "2026-06-06T19:59:59+08:00",
-      "full_deadline_raw": "2026-06-05 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "December 14-18, 2026",
-      "place": "Universitat Rovira i Virgili, Tarragona, Spain",
-      "comment": "Round 2",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:50+08:00"
-    },
-    {
-      "id": "esem-ervr-2026-research-track",
-      "slug": "esem-ervr",
-      "name": "ESEM-ERVR 2026",
-      "full_name": "International Symposium on Empirical Software Engineering and Measurement - Emerging Results, Vision and Reflection Papers",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/track/eseiw-2026/eseiw-2026-emerging-results-and-vision-track",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-05-30T19:59:00+08:00",
-      "full_deadline_raw": "['2026-05-29 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 4 - October 9, 2026",
-      "place": "München, Germany",
-      "comment": "Mandatory abstract deadline on May 22, 2026.",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:12+08:00"
     },
     {
       "id": "etaps-2027-research-c1",
@@ -6977,376 +6236,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:46+08:00"
-    },
-    {
-      "id": "esem-igc-2026-research-track",
-      "slug": "esem-igc",
-      "name": "ESEM-IGC 2026",
-      "full_name": "International Symposium on Empirical Software Engineering and Measurement - Industry, Government, and Community",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/track/eseiw-2026/eseiw-2026-esem---industry--government--and-community-track",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-05-28T19:59:00+08:00",
-      "full_deadline_raw": "['2026-05-27 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 4 - October 9, 2026",
-      "place": "München, Germany",
-      "comment": "Mandatory abstract deadline on May 20, 2026.",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "atva-2026-research",
-      "slug": "atva",
-      "name": "ATVA 2026",
-      "full_name": "International Symposium on Automated Technology for Verification and Analysis",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/track/aplas-atva-2026/atva-2026",
-      "sub_fields": [
-        "软件测试",
-        "程序分析与验证"
-      ],
-      "rank": {
-        "ccf": "C",
-        "core": "B"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2026-05-20T19:59:59+08:00",
-      "abstract_deadline_raw": "2026-05-19 23:59:59 (AoE)",
-      "full_deadline_bjt": "2026-05-22T19:59:59+08:00",
-      "full_deadline_raw": "May 21, 2026 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "December 1-4, 2026",
-      "place": "Hong Kong SAR, China",
-      "comment": "",
-      "source": "researchr",
-      "default_subscribed": false,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:05:06+08:00"
-    },
-    {
-      "id": "ase-nier-2026-research-track",
-      "slug": "ase-nier",
-      "name": "ASE-NIER 2026",
-      "full_name": "International Conference on Automated Software Engineering (ASE) - New Ideas and Emerging Results Track",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/track/ase-2026/ase-2026-nier",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-05-13T19:59:00+08:00",
-      "full_deadline_raw": "['2026-05-12 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 12 - October 16, 2026",
-      "place": "Munich, Germany",
-      "comment": "",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "esem-2026-research",
-      "slug": "esem",
-      "name": "ESEM 2026",
-      "full_name": "International Symposium on Empirical Software Engineering and Measurement",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/eseiw-2026",
-      "sub_fields": [
-        "软件工程",
-        "软件测试"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "A"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2026-05-12T19:59:59+08:00",
-      "abstract_deadline_raw": "2026-05-11 23:59:59 (AoE)",
-      "full_deadline_bjt": "2026-03-11T19:59:59+08:00",
-      "full_deadline_raw": "10 Mar 2026 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": "预计 2027年4~5月（参考往届）",
-      "time_estimated": false,
-      "conference_date": "October 8-9, 2026",
-      "place": "München, Germany",
-      "comment": "",
-      "source": "researchr",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:05:06+08:00"
-    },
-    {
-      "id": "ase-td-2026-research-track",
-      "slug": "ase-td",
-      "name": "ASE-TD 2026",
-      "full_name": "International Conference on Automated Software Engineering (ASE) - Tools and Datasets",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/track/ase-2026/ase-2026-tools-and-data-sets",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-05-12T19:59:00+08:00",
-      "full_deadline_raw": "['2026-05-11 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 12 - October 16, 2026",
-      "place": "Munich, Germany",
-      "comment": "",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "icsoc-2026-research-c1",
-      "slug": "icsoc",
-      "name": "ICSOC 2026 (Early round)",
-      "full_name": "International Conference on Service Oriented Computing",
-      "category": "intl_conf",
-      "url": "https://icsoc2026.it.p.lodz.pl/",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "A"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "Early round",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-05-11T19:59:59+08:00",
-      "full_deadline_raw": "2026-05-10 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "December 1-4, 2026",
-      "place": "Lodz, Poland",
-      "comment": "Early round",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:48+08:00"
-    },
-    {
-      "id": "seke-2026-research",
-      "slug": "seke",
-      "name": "SEKE 2026",
-      "full_name": "International Conference on Software Engineering and Knowledge Engineering",
-      "category": "intl_conf",
-      "url": "https://ksiresearch.org/seke/seke26.html",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "C",
-        "core": "C"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "CFP and proceedings event dates conflict",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-05-11T12:59:59+08:00",
-      "full_deadline_raw": "2026-05-10 23:59:59 (UTC-5)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 1-7, 2026",
-      "place": "Toronto, Canada & Virtual",
-      "comment": "CFP and proceedings event dates conflict",
-      "source": "ccfddl",
-      "default_subscribed": false,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:53+08:00"
-    },
-    {
-      "id": "sas-2026-research",
-      "slug": "sas",
-      "name": "SAS 2026",
-      "full_name": "International Static Analysis Symposium",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/splash-issta-2026/sas-2026",
-      "sub_fields": [
-        "软件测试",
-        "程序分析与验证"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "B"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2026-05-02T19:59:59+08:00",
-      "abstract_deadline_raw": "2026-05-01 23:59:59 (AoE)",
-      "full_deadline_bjt": "2026-05-08T19:59:59+08:00",
-      "full_deadline_raw": "2026-05-07 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 6-8, 2026",
-      "place": "Oakland, California, USA",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:53+08:00"
-    },
-    {
-      "id": "internetware-2026-research-c2",
-      "slug": "internetware",
-      "name": "Internetware 2026 (Round 2)",
-      "full_name": "Asia-Pacific Symposium on Internetware",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/internetware-2026",
-      "sub_fields": [
-        "软件工程",
-        "软件测试",
-        "AI4SE"
-      ],
-      "rank": {
-        "ccf": "C",
-        "core": "N",
-        "label": "国内发起国际会"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "Round 2",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2026-04-28T19:59:59+08:00",
-      "abstract_deadline_raw": "2026-04-27 23:59:59 (UTC-12)",
-      "full_deadline_bjt": "2026-05-05T19:59:59+08:00",
-      "full_deadline_raw": "2026-05-04 23:59:59 (UTC-12)",
-      "deadline_tbd": false,
-      "estimated_month": "预计 2027年3~4月（参考往届）",
-      "time_estimated": false,
-      "conference_date": "July 18-20, 2026",
-      "place": "Gold Coast, Australia",
-      "comment": "Round 2",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:49+08:00"
-    },
-    {
-      "id": "issre-2026-research",
-      "slug": "issre",
-      "name": "ISSRE 2026",
-      "full_name": "International Symposium on Software Reliability Engineering",
-      "category": "intl_conf",
-      "url": "https://cyprusconferences.org/issre2026/",
-      "sub_fields": [
-        "软件工程",
-        "软件测试"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "A"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2026-04-25T19:59:59+08:00",
-      "abstract_deadline_raw": "2026-04-24 23:59:59 (AoE)",
-      "full_deadline_bjt": "2026-04-25T19:59:59+08:00",
-      "full_deadline_raw": "2026-04-24 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 21-23, 2026",
-      "place": "Limassol, Cyprus",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:49+08:00"
-    },
-    {
-      "id": "ase-is-2026-research-track",
-      "slug": "ase-is",
-      "name": "ASE-IS 2026",
-      "full_name": "International Conference on Automated Software Engineering (ASE) - Industry Showcase",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/track/ase-2026/ase-2026-industry-showcase",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-04-24T19:59:00+08:00",
-      "full_deadline_raw": "['2026-04-23 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 12 - October 16, 2026",
-      "place": "Munich, Germany",
-      "comment": "",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:56+08:00"
     },
     {
       "id": "wikicfp-192734",
@@ -7377,413 +6267,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "dsd-rpt-2026-research-track",
-      "slug": "dsd-rpt",
-      "name": "DSD-RPT 2026",
-      "full_name": "Euromicro Conference Series on Digital System Design (DSD) - Research Paper Track",
-      "category": "intl_conf",
-      "url": "https://dsd-seaa.com/dsd2026/",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-04-16T19:59:00+08:00",
-      "full_deadline_raw": "['2026-04-15 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "September 2 - September 5, 2026",
-      "place": "Krakow, Poland",
-      "comment": "",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "seaa-rpt-2026-research-track",
-      "slug": "seaa-rpt",
-      "name": "SEAA-RPT 2026",
-      "full_name": "Euromicro Conference Series on Software Engineering and Advanced Applications (SEAA) - Research Paper Track",
-      "category": "intl_conf",
-      "url": "https://dsd-seaa.com/seaa2026/",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-04-16T19:59:00+08:00",
-      "full_deadline_raw": "['2026-04-15 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "September 2 - September 5, 2026",
-      "place": "Krakow, Poland",
-      "comment": "",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "esem-rr-2026-research-track",
-      "slug": "esem-rr",
-      "name": "ESEM-RR 2026",
-      "full_name": "International Symposium on Empirical Software Engineering and Measurement - Registered Reports",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/track/eseiw-2026/eseiw-2026-esem---registered-reports-track",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-04-14T19:59:00+08:00",
-      "full_deadline_raw": "['2026-04-13 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 4 - October 9, 2026",
-      "place": "München, Germany",
-      "comment": "Multiple deadlines, see call for papers for details.",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "qrs-2026-research",
-      "slug": "qrs",
-      "name": "QRS 2026",
-      "full_name": "IEEE International Conference on Software Quality, Reliability and Security",
-      "category": "intl_conf",
-      "url": "https://qrs26.techconf.org/",
-      "sub_fields": [
-        "软件工程",
-        "软件测试"
-      ],
-      "rank": {
-        "ccf": "C",
-        "core": "C"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2026-04-09T19:59:59+08:00",
-      "abstract_deadline_raw": "2026-04-08 23:59:59 (AoE)",
-      "full_deadline_bjt": "2026-04-23T19:59:59+08:00",
-      "full_deadline_raw": "2026-04-22 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": "预计 2027年3~4月（参考往届）",
-      "time_estimated": false,
-      "conference_date": "July 22-25, 2026",
-      "place": "University of Florence, Florence, Italy",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:52+08:00"
-    },
-    {
-      "id": "internetware-2026-research-c1",
-      "slug": "internetware",
-      "name": "Internetware 2026 (Round 1)",
-      "full_name": "Asia-Pacific Symposium on Internetware",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/internetware-2026",
-      "sub_fields": [
-        "软件工程",
-        "软件测试",
-        "AI4SE"
-      ],
-      "rank": {
-        "ccf": "C",
-        "core": "N",
-        "label": "国内发起国际会"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "Round 1",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2026-03-29T19:59:59+08:00",
-      "abstract_deadline_raw": "2026-03-28 23:59:59 (UTC-12)",
-      "full_deadline_bjt": "2026-04-05T19:59:59+08:00",
-      "full_deadline_raw": "2026-04-04 23:59:59 (UTC-12)",
-      "deadline_tbd": false,
-      "estimated_month": "预计 2027年3~4月（参考往届）",
-      "time_estimated": false,
-      "conference_date": "July 18-20, 2026",
-      "place": "Gold Coast, Australia",
-      "comment": "Round 1",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:49+08:00"
-    },
-    {
-      "id": "ase-2026-research",
-      "slug": "ase",
-      "name": "ASE 2026",
-      "full_name": "International Conference on Automated Software Engineering",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/ase-2026",
-      "sub_fields": [
-        "软件工程",
-        "软件测试",
-        "AI4SE"
-      ],
-      "rank": {
-        "ccf": "A",
-        "core": "A*"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "March 30 updates only",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-03-27T19:59:59+08:00",
-      "full_deadline_raw": "2026-03-26 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 13-15, 2026",
-      "place": "Munich, Germany",
-      "comment": "March 30 updates only",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:44+08:00"
-    },
-    {
-      "id": "sosp-2026-research",
-      "slug": "sosp",
-      "name": "SOSP 2026",
-      "full_name": "ACM Symposium on Operating Systems Principles",
-      "category": "intl_conf",
-      "url": "https://sigops.org/s/conferences/sosp/2026/index.html",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "A",
-        "core": "A*"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2026-03-27T19:59:59+08:00",
-      "abstract_deadline_raw": "2026-03-26 23:59:59 (AoE)",
-      "full_deadline_bjt": "2026-04-02T19:59:59+08:00",
-      "full_deadline_raw": "2026-04-01 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "September 30 - October 2, 2026",
-      "place": "Clarion Congress Hotel Prague, Prague, Czechia",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:54+08:00"
-    },
-    {
-      "id": "icws-2026-research",
-      "slug": "icws",
-      "name": "ICWS 2026",
-      "full_name": "IEEE International Conference on Web Services (Research Track)",
-      "category": "intl_conf",
-      "url": "https://services.conferences.computer.org/2026/icws-2026/",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "A"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-03-23T19:59:59+08:00",
-      "full_deadline_raw": "2026-03-22 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "July 13-18, 2026",
-      "place": "Sydney, Australia",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:49+08:00"
-    },
-    {
-      "id": "sse-2026-research",
-      "slug": "sse",
-      "name": "SSE 2026",
-      "full_name": "IEEE International Conference on Software Services Engineering",
-      "category": "intl_conf",
-      "url": "https://services.conferences.computer.org/2026/sse/",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "C",
-        "core": "B"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-03-23T19:59:59+08:00",
-      "full_deadline_raw": "2026-03-22 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "July 13-18, 2026",
-      "place": "Sydney, Australia",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": false,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:54+08:00"
-    },
-    {
-      "id": "models-2026-research",
-      "slug": "models",
-      "name": "MoDELS 2026",
-      "full_name": "International Conference on Model Driven Engineering Languages and Systems",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/models-2026",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "A"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2026-03-21T19:59:59+08:00",
-      "abstract_deadline_raw": "2026-03-20 23:59:59 (AoE)",
-      "full_deadline_bjt": "2026-03-28T19:59:59+08:00",
-      "full_deadline_raw": "2026-03-27 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 7-9, 2026",
-      "place": "Málaga, Spain",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:50+08:00"
-    },
-    {
-      "id": "oopsla-2026-research-c2",
-      "slug": "oopsla",
-      "name": "OOPSLA 2026 (Round 2)",
-      "full_name": "Conference on Object-Oriented Programming Systems, Languages, and Applications",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/track/splash-2026/oopsla-2026",
-      "sub_fields": [
-        "程序分析与验证",
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "A",
-        "core": "A"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "Round 2",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-03-18T19:59:59+08:00",
-      "full_deadline_raw": "2026-03-17 23:59:59 (UTC-12)",
-      "deadline_tbd": false,
-      "estimated_month": "预计 2027年4月 (Round 2)",
-      "time_estimated": false,
-      "conference_date": "October 5-7, 2026",
-      "place": "Oakland, California, United States",
-      "comment": "Round 2",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:51+08:00"
-    },
-    {
-      "id": "lctes-2026-research",
-      "slug": "lctes",
-      "name": "LCTES 2026",
-      "full_name": "International Conference on Languages, Compilers and Tools for Embedded Systems",
-      "category": "intl_conf",
-      "url": "https://pldi26.sigplan.org/home/LCTES-2026",
-      "sub_fields": [
-        "程序分析与验证"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "B"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2026-03-14T19:59:59+08:00",
-      "abstract_deadline_raw": "2026-03-13 23:59:59 (AoE)",
-      "full_deadline_bjt": "2026-03-21T19:59:59+08:00",
-      "full_deadline_raw": "2026-03-20 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "June 15-16, 2026",
-      "place": "Boulder, Colorado, USA",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:50+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "wikicfp-192407",
@@ -7817,446 +6301,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "cp-2026-research",
-      "slug": "cp",
-      "name": "CP 2026",
-      "full_name": "International Conference on Principles and Practice of Constraint Programming",
-      "category": "intl_conf",
-      "url": "https://cp2026.a4cp.org/",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "A"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2026-03-03T19:00:00+08:00",
-      "abstract_deadline_raw": "2026-03-02 23:00:00 (AoE)",
-      "full_deadline_bjt": "2026-03-15T19:00:00+08:00",
-      "full_deadline_raw": "2026-03-14 23:00:00 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "July 20-23, 2026",
-      "place": "Lisbon, Portugal",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:45+08:00"
-    },
-    {
-      "id": "tase-2026-research",
-      "slug": "tase",
-      "name": "TASE 2026",
-      "full_name": "Theoretical Aspects of Software Engineering",
-      "category": "intl_conf",
-      "url": "https://tase2026.github.io/",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "C",
-        "core": "N"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2026-03-02T19:59:59+08:00",
-      "abstract_deadline_raw": "2026-03-01 23:59:59 (AoE)",
-      "full_deadline_bjt": "2026-03-08T19:59:59+08:00",
-      "full_deadline_raw": "2026-03-07 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "July 4-6, 2026",
-      "place": "Shanghai, China",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": false,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:55+08:00"
-    },
-    {
-      "id": "icsme-2026-research",
-      "slug": "icsme",
-      "name": "ICSME 2026",
-      "full_name": "International Conference on Software Maintenance and Evolution",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/icsme-2026",
-      "sub_fields": [
-        "软件工程",
-        "软件测试"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "A"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2026-02-28T19:59:59+08:00",
-      "abstract_deadline_raw": "2026-02-27 23:59:59 (AoE)",
-      "full_deadline_bjt": "2026-03-07T19:59:59+08:00",
-      "full_deadline_raw": "2026-03-06 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "September 16-18, 2026",
-      "place": "Benevento, Italy",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:48+08:00"
-    },
-    {
-      "id": "compsac-2026-research",
-      "slug": "compsac",
-      "name": "COMPSAC 2026",
-      "full_name": "International Computer Software and Applications Conference",
-      "category": "intl_conf",
-      "url": "https://ieeecompsac.computer.org/2026/",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "C",
-        "core": "B"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-02-21T19:59:59+08:00",
-      "full_deadline_raw": "2026-02-20 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "July 7-10, 2026",
-      "place": "Madrid, Spain",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": false,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:45+08:00"
-    },
-    {
-      "id": "data4softsec-2026-research-track",
-      "slug": "data4softsec",
-      "name": "Data4SoftSec 2026",
-      "full_name": "The 1st Workshop on Datasets for Software Security",
-      "category": "intl_conf",
-      "url": "https://data4softsec26.ieee-security.org",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-02-21T19:59:00+08:00",
-      "full_deadline_raw": "['2026-02-20 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "May 21, 2026 with IEEE S&P 2026",
-      "place": "San Francisco, California, USA",
-      "comment": "",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "ssbse-2026-research-track",
-      "slug": "ssbse",
-      "name": "SSBSE 2026",
-      "full_name": "Symposium on Search-Based Software Engineering - Research Paper Track",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/ssbse-2026",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-02-21T19:59:00+08:00",
-      "full_deadline_raw": "['2026-02-20 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "July 5 - July 6, co-hosted with FSE 2026",
-      "place": "Montreal, Canada",
-      "comment": "",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "icfp-2026-research",
-      "slug": "icfp",
-      "name": "ICFP 2026",
-      "full_name": "International Conference on Function Programming",
-      "category": "intl_conf",
-      "url": "https://icfp26.sigplan.org/",
-      "sub_fields": [
-        "程序分析与验证"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "A"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-02-20T19:59:59+08:00",
-      "full_deadline_raw": "2026-02-19 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "August 25-27, 2026",
-      "place": "Indiana University Indianapolis, United States",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:47+08:00"
-    },
-    {
-      "id": "re-2026-research",
-      "slug": "re",
-      "name": "RE 2026",
-      "full_name": "IEEE International Requirements Engineering Conference",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/RE-2026",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "A"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "Research Papers",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2026-02-17T19:59:59+08:00",
-      "abstract_deadline_raw": "2026-02-16 23:59:59 (AoE)",
-      "full_deadline_bjt": "2026-02-24T19:59:59+08:00",
-      "full_deadline_raw": "2026-02-23 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "August 17-21, 2026",
-      "place": "Montreal, Canada",
-      "comment": "Research Papers",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:52+08:00"
-    },
-    {
-      "id": "ecoop-2026-research-c2",
-      "slug": "ecoop",
-      "name": "ECOOP 2026 (Round 2)",
-      "full_name": "European Conference on Object-Oriented Programming",
-      "category": "intl_conf",
-      "url": "https://2026.ecoop.org/",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "A"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "Round 2",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-02-13T19:59:59+08:00",
-      "full_deadline_raw": "2026-02-12 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "July 1-3, 2026",
-      "place": "Brussels, Belgium",
-      "comment": "Round 2",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:45+08:00"
-    },
-    {
-      "id": "issta-2026-research",
-      "slug": "issta",
-      "name": "ISSTA 2026",
-      "full_name": "ACM SIGSOFT International Symposium on Software Testing and Analysis",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/issta-2026",
-      "sub_fields": [
-        "软件工程",
-        "软件测试",
-        "程序分析与验证"
-      ],
-      "rank": {
-        "ccf": "A",
-        "core": "A"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-01-30T19:59:59+08:00",
-      "full_deadline_raw": "2026-01-29 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 7-9, 2026",
-      "place": "Oakland, California, United States",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:49+08:00"
-    },
-    {
-      "id": "ease-2026-research",
-      "slug": "ease",
-      "name": "EASE 2026",
-      "full_name": "International Conference on Evaluation and Assessment in Software Engineering",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/ease-2026",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "C",
-        "core": "A"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "Research Papers",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2026-01-17T19:59:59+08:00",
-      "abstract_deadline_raw": "2026-01-16 23:59:59 (AoE)",
-      "full_deadline_bjt": "2026-01-24T19:59:59+08:00",
-      "full_deadline_raw": "2026-01-23 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "June 9 - 12, 2026",
-      "place": "Glasgow, United Kingdom",
-      "comment": "Research Papers",
-      "source": "ccfddl",
-      "default_subscribed": false,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:45+08:00"
-    },
-    {
-      "id": "promise-2026-research-track",
-      "slug": "promise",
-      "name": "PROMISE 2026",
-      "full_name": "International Conference on Predictive Models and Data Analytics in Software Engineering",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/promise-2026",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2026-01-17T19:59:00+08:00",
-      "full_deadline_raw": "['2026-01-16 23:59'] (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "TBD, co-hosted with FSE 2026",
-      "place": "Montreal, Canada",
-      "comment": "Abstract deadline on Jan 9, 2026.",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "icst-2026-research",
-      "slug": "icst",
-      "name": "ICST 2026",
-      "full_name": "IEEE International Conference on Software Testing, Verification and Validation",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/icst-2026",
-      "sub_fields": [
-        "软件工程",
-        "软件测试",
-        "程序分析与验证"
-      ],
-      "rank": {
-        "ccf": "C",
-        "core": "A",
-        "label": "测试顶会"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2025-12-23T19:59:59+08:00",
-      "full_deadline_raw": "2025-12-22 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": "预计 2027年10~11月（参考往届）",
-      "time_estimated": false,
-      "conference_date": "May 19-21, 2026",
-      "place": "Daejeon, South Korea",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:49+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "wikicfp-191211",
@@ -8289,245 +6334,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "middleware-2026-research-c1",
-      "slug": "middleware",
-      "name": "Middleware 2026 (Round 1)",
-      "full_name": "International Middleware Conference",
-      "category": "intl_conf",
-      "url": "https://middleware-conf.github.io/2026/",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "A"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "Round 1",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2025-12-10T19:59:59+08:00",
-      "abstract_deadline_raw": "2025-12-09 23:59:59 (AoE)",
-      "full_deadline_bjt": "2025-12-13T19:59:59+08:00",
-      "full_deadline_raw": "2025-12-12 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "December 14-18, 2026",
-      "place": "Universitat Rovira i Virgili, Tarragona, Spain",
-      "comment": "Round 1",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:50+08:00"
-    },
-    {
-      "id": "ispass-2026-research",
-      "slug": "ispass",
-      "name": "ISPASS 2026",
-      "full_name": "International Symposium on Performance Analysis of Systems and Software",
-      "category": "intl_conf",
-      "url": "https://ispass.org/ispass2026/",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "C",
-        "core": "B"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2025-12-09T06:00:00+08:00",
-      "abstract_deadline_raw": "2025-12-08 17:00:00 (UTC-5)",
-      "full_deadline_bjt": "2025-12-16T06:00:00+08:00",
-      "full_deadline_raw": "2025-12-15 17:00:00 (UTC-5)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "April 27-28, 2026",
-      "place": "Seoul, South Korea",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": false,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:49+08:00"
-    },
-    {
-      "id": "osdi-2026-research",
-      "slug": "osdi",
-      "name": "OSDI 2026",
-      "full_name": "USENIX Symposium on Operating Systems Design and Implementation",
-      "category": "intl_conf",
-      "url": "https://www.usenix.org/conference/osdi26",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "A",
-        "core": "A*"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2025-12-05T06:59:59+08:00",
-      "abstract_deadline_raw": "2025-12-04 22:59:59 (UTC)",
-      "full_deadline_bjt": "2025-12-12T06:59:59+08:00",
-      "full_deadline_raw": "2025-12-11 22:59:59 (UTC)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "July 13-15, 2026",
-      "place": "Seattle, WA, USA",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:51+08:00"
-    },
-    {
-      "id": "ecoop-2026-research-c1",
-      "slug": "ecoop",
-      "name": "ECOOP 2026 (Round 1)",
-      "full_name": "European Conference on Object-Oriented Programming",
-      "category": "intl_conf",
-      "url": "https://2026.ecoop.org/",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "A"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "Round 1",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2025-11-28T19:59:59+08:00",
-      "full_deadline_raw": "2025-11-27 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "July 1-3, 2026",
-      "place": "Brussels, Belgium",
-      "comment": "Round 1",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:45+08:00"
-    },
-    {
-      "id": "fm-2026-research",
-      "slug": "fm",
-      "name": "FM 2026",
-      "full_name": "International Symposium on Formal Methods",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/fm-2026",
-      "sub_fields": [
-        "程序分析与验证"
-      ],
-      "rank": {
-        "ccf": "A",
-        "core": "A"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "Optional abstract registration",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2025-11-26T19:59:59+08:00",
-      "abstract_deadline_raw": "2025-11-25 23:59:59 (AoE)",
-      "full_deadline_bjt": "2025-12-03T19:59:59+08:00",
-      "full_deadline_raw": "2025-12-02 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "May 20-22, 2026",
-      "place": "Tokyo, Japan",
-      "comment": "Optional abstract registration",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:46+08:00"
-    },
-    {
-      "id": "caise-2026-research",
-      "slug": "caise",
-      "name": "CAiSE 2026",
-      "full_name": "International Conference on Advanced Information Systems Engineering",
-      "category": "intl_conf",
-      "url": "https://caise26.polimi.it/",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "A"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2025-11-22T19:59:59+08:00",
-      "abstract_deadline_raw": "2025-11-21 23:59:59 (AoE)",
-      "full_deadline_bjt": "2025-11-29T19:59:59+08:00",
-      "full_deadline_raw": "2025-11-28 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "June 10-12, 2026",
-      "place": "Verona, Italy",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:44+08:00"
-    },
-    {
-      "id": "pldi-2026-research",
-      "slug": "pldi",
-      "name": "PLDI 2026",
-      "full_name": "ACM SIGPLAN Conference on Programming Language Design & Implementation",
-      "category": "intl_conf",
-      "url": "https://pldi26.sigplan.org/",
-      "sub_fields": [
-        "程序分析与验证"
-      ],
-      "rank": {
-        "ccf": "A",
-        "core": "A*"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2025-11-14T19:59:59+08:00",
-      "full_deadline_raw": "2025-11-13 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "June 17-19, 2026",
-      "place": "Boulder, Colorado, United States",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:51+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "wikicfp-189493",
@@ -8559,7 +6366,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "wikicfp-188789",
@@ -8591,493 +6398,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
-    },
-    {
-      "id": "pepm-2026-research",
-      "slug": "pepm",
-      "name": "PEPM 2026",
-      "full_name": "ACM SIGPLAN Workshop on Partial Evaluation and Program Manipulation",
-      "category": "intl_conf",
-      "url": "https://popl26.sigplan.org/home/pepm-2026",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "C"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2025-10-25T19:59:59+08:00",
-      "full_deadline_raw": "2025-10-24 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "January 13, 2026",
-      "place": "Rennes, France",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": false,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:51+08:00"
-    },
-    {
-      "id": "icse-chase-2026-research",
-      "slug": "icse-chase",
-      "name": "ICSE-CHASE 2026",
-      "full_name": "International Conference on Cooperative and Human Aspects of Software Engineering",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/chase-2026",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "N",
-        "core": "B"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2025-10-24T19:59:59+08:00",
-      "full_deadline_raw": "2025-10-23 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "April 13-14, 2026",
-      "place": "Rio De Janeiro, Brazil",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": false,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:47+08:00"
-    },
-    {
-      "id": "msr-2026-research",
-      "slug": "msr",
-      "name": "MSR 2026",
-      "full_name": "International Conference on Mining Software Repositories",
-      "category": "intl_conf",
-      "url": "https://2026.msrconf.org/",
-      "sub_fields": [
-        "软件工程",
-        "AI4SE"
-      ],
-      "rank": {
-        "ccf": "C",
-        "core": "A"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2025-10-21T19:59:59+08:00",
-      "abstract_deadline_raw": "2025-10-20 23:59:59 (AoE)",
-      "full_deadline_bjt": "2025-10-24T19:59:59+08:00",
-      "full_deadline_raw": "2025-10-23 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": "预计 2027年11月（参考往届）",
-      "time_estimated": false,
-      "conference_date": "April 13-14, 2026",
-      "place": "Rio de Janeiro, Brazil",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:50+08:00"
-    },
-    {
-      "id": "icpc-2026-research",
-      "slug": "icpc",
-      "name": "ICPC 2026",
-      "full_name": "IEEE International Conference on Program Comprehension",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/icpc-2026",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "A"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2025-10-21T05:00:00+08:00",
-      "abstract_deadline_raw": "2025-10-20 09:00:00 (AoE)",
-      "full_deadline_bjt": "2025-10-24T19:59:59+08:00",
-      "full_deadline_raw": "2025-10-23 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "April 12-13, 2026",
-      "place": "Rio de Janeiro, Brazil",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:47+08:00"
-    },
-    {
-      "id": "etaps-2026-research-c2",
-      "slug": "etaps",
-      "name": "ETAPS 2026 (ESOP round 2, FASE, FoSSaCS, TACAS)",
-      "full_name": "European Joint Conferences on Theory and Practice of Software",
-      "category": "intl_conf",
-      "url": "https://etaps.org/2026",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "N"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "ESOP round 2, FASE, FoSSaCS, TACAS",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2025-10-17T19:59:59+08:00",
-      "full_deadline_raw": "2025-10-16 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "April 13-16, 2026",
-      "place": "Torino, Italy",
-      "comment": "ESOP round 2, FASE, FoSSaCS, TACAS",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:46+08:00"
-    },
-    {
-      "id": "oopsla-2026-research-c1",
-      "slug": "oopsla",
-      "name": "OOPSLA 2026 (Round 1)",
-      "full_name": "Conference on Object-Oriented Programming Systems, Languages, and Applications",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/track/splash-2026/oopsla-2026",
-      "sub_fields": [
-        "程序分析与验证",
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "A",
-        "core": "A"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "Round 1",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2025-10-11T19:59:59+08:00",
-      "full_deadline_raw": "2025-10-10 23:59:59 (UTC-12)",
-      "deadline_tbd": false,
-      "estimated_month": "预计 2027年4月 (Round 2)",
-      "time_estimated": false,
-      "conference_date": "October 5-7, 2026",
-      "place": "Oakland, California, United States",
-      "comment": "Round 1",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:51+08:00"
-    },
-    {
-      "id": "refsq-2026-research",
-      "slug": "refsq",
-      "name": "REFSQ 2026",
-      "full_name": "Requirements Engineering: Foundation for Software Quality",
-      "category": "intl_conf",
-      "url": "https://2026.refsq.org/",
-      "sub_fields": [
-        "软件工程",
-        "软件测试"
-      ],
-      "rank": {
-        "ccf": "C",
-        "core": "B"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "Regular research papers; abstract submission is optional",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2025-10-11T19:59:59+08:00",
-      "abstract_deadline_raw": "2025-10-10 23:59:59 (AoE)",
-      "full_deadline_bjt": "2025-10-18T19:59:59+08:00",
-      "full_deadline_raw": "2025-10-17 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "March 23-26, 2026",
-      "place": "Poznań, Poland",
-      "comment": "Regular research papers; abstract submission is optional",
-      "source": "ccfddl",
-      "default_subscribed": false,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:52+08:00"
-    },
-    {
-      "id": "saner-2026-research",
-      "slug": "saner",
-      "name": "SANER 2026",
-      "full_name": "IEEE International Conference on Software Analysis, Evolution and Reengineering",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/saner-2026",
-      "sub_fields": [
-        "软件工程",
-        "程序分析与验证"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "A"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2025-10-10T19:59:59+08:00",
-      "abstract_deadline_raw": "2025-10-09 23:59:59 (AoE)",
-      "full_deadline_bjt": "2025-10-17T19:59:59+08:00",
-      "full_deadline_raw": "2025-10-16 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": "预计 2027年9月（参考往届）",
-      "time_estimated": false,
-      "conference_date": "March 18-20, 2026",
-      "place": "Limassol, Cyprus",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:53+08:00"
-    },
-    {
-      "id": "vmcai-2026-research",
-      "slug": "vmcai",
-      "name": "VMCAI 2026",
-      "full_name": "International Conference on Verification, Model Checking, and Abstract Interpretation",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/VMCAI-2026",
-      "sub_fields": [
-        "软件测试",
-        "程序分析与验证"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "B"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2025-09-16T19:59:59+08:00",
-      "full_deadline_raw": "2025-09-15 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "January 12-13, 2026",
-      "place": "Rennes, France",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:55+08:00"
-    },
-    {
-      "id": "fse-2026-research",
-      "slug": "fse",
-      "name": "FSE 2026",
-      "full_name": "ACM International Conference on the Foundations of Software Engineering",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/fse-2026",
-      "sub_fields": [
-        "软件工程",
-        "软件测试",
-        "AI4SE"
-      ],
-      "rank": {
-        "ccf": "A",
-        "core": "A*"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2025-09-05T19:59:59+08:00",
-      "abstract_deadline_raw": "2025-09-04 23:59:59 (AoE)",
-      "full_deadline_bjt": "2025-09-12T19:59:59+08:00",
-      "full_deadline_raw": "2025-09-11 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": "预计 2027年9~10月（参考往届）",
-      "time_estimated": false,
-      "conference_date": "July 7-9, 2026",
-      "place": "Montréal, Canada",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:46+08:00"
-    },
-    {
-      "id": "icse-2026-research-c2",
-      "slug": "icse",
-      "name": "ICSE 2026 (Cycle 2; optional abstract)",
-      "full_name": "International Conference on Software Engineering",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/icse-2026",
-      "sub_fields": [
-        "软件工程",
-        "软件测试",
-        "AI4SE"
-      ],
-      "rank": {
-        "ccf": "A",
-        "core": "A*"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "Cycle 2; optional abstract",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2025-07-12T19:59:59+08:00",
-      "abstract_deadline_raw": "2025-07-11 23:59:59 (AoE)",
-      "full_deadline_bjt": "2025-07-19T19:59:59+08:00",
-      "full_deadline_raw": "2025-07-18 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": "预计 2027年7月（参考往届）",
-      "time_estimated": false,
-      "conference_date": "April 15-17, 2026",
-      "place": "Rio De Janeiro, Brazil",
-      "comment": "Cycle 2; optional abstract",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:47+08:00"
-    },
-    {
-      "id": "popl-2026-research",
-      "slug": "popl",
-      "name": "POPL 2026",
-      "full_name": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages",
-      "category": "intl_conf",
-      "url": "https://popl26.sigplan.org/",
-      "sub_fields": [
-        "程序分析与验证"
-      ],
-      "rank": {
-        "ccf": "A",
-        "core": "A*"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2025-07-11T19:59:59+08:00",
-      "full_deadline_raw": "2025-07-10 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "January 14-16, 2026",
-      "place": "Rennes, France",
-      "comment": "",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:51+08:00"
-    },
-    {
-      "id": "etaps-2026-research-c1",
-      "slug": "etaps",
-      "name": "ETAPS 2026 (ESOP round 1)",
-      "full_name": "European Joint Conferences on Theory and Practice of Software",
-      "category": "intl_conf",
-      "url": "https://etaps.org/2026",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "B",
-        "core": "N"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "ESOP round 1",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2025-06-04T19:59:59+08:00",
-      "full_deadline_raw": "2025-06-03 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "April 13-16, 2026",
-      "place": "Torino, Italy",
-      "comment": "ESOP round 1",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:46+08:00"
-    },
-    {
-      "id": "icse-2026-research-c1",
-      "slug": "icse",
-      "name": "ICSE 2026 (Cycle 1)",
-      "full_name": "International Conference on Software Engineering",
-      "category": "intl_conf",
-      "url": "https://conf.researchr.org/home/icse-2026",
-      "sub_fields": [
-        "软件工程",
-        "软件测试",
-        "AI4SE"
-      ],
-      "rank": {
-        "ccf": "A",
-        "core": "A*"
-      },
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "Cycle 1",
-      "is_rolling": false,
-      "abstract_deadline_bjt": "2025-03-08T19:59:59+08:00",
-      "abstract_deadline_raw": "2025-03-07 23:59:59 (AoE)",
-      "full_deadline_bjt": "2025-03-15T19:59:59+08:00",
-      "full_deadline_raw": "2025-03-14 23:59:59 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": "预计 2027年7月（参考往届）",
-      "time_estimated": false,
-      "conference_date": "April 15-17, 2026",
-      "place": "Rio De Janeiro, Brazil",
-      "comment": "Cycle 1",
-      "source": "ccfddl",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:47+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "wikicfp-185481",
@@ -9109,7 +6430,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-180862",
@@ -9140,7 +6461,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-178851",
@@ -9172,7 +6493,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-170620",
@@ -9204,7 +6525,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-170618",
@@ -9236,7 +6557,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-170737",
@@ -9268,7 +6589,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-153594",
@@ -9300,7 +6621,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-154332",
@@ -9331,7 +6652,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-155660",
@@ -9362,7 +6683,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-122564",
@@ -9394,7 +6715,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-123642",
@@ -9426,7 +6747,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-100012",
@@ -9457,7 +6778,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-88589",
@@ -9488,7 +6809,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-89743",
@@ -9519,7 +6840,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-77999",
@@ -9550,7 +6871,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-74486",
@@ -9581,7 +6902,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-72580",
@@ -9613,7 +6934,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-59431",
@@ -9645,7 +6966,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-61552",
@@ -9677,7 +6998,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "wikicfp-56675",
@@ -9709,7 +7030,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:57+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "id": "aiware-axvt-2027-research-track",
@@ -9740,7 +7061,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "aiware-bdt-2027-research-track",
@@ -9771,7 +7092,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "aiware-idt-2027-research-track",
@@ -9802,7 +7123,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "apsec-2027-research",
@@ -9836,7 +7157,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "ind-agile-testing-days-2027-2027",
@@ -9870,7 +7191,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:05:06+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:12+08:00"
     },
     {
       "id": "cav-2027-research",
@@ -9905,7 +7226,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "chinasoft-2027-main",
@@ -9940,7 +7261,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "esem-2027-research",
@@ -9975,7 +7296,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "ind-eurostar-2027",
@@ -10009,7 +7330,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "ind-eurostar-2027-software-testing-conference-2027",
@@ -10043,7 +7364,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:05:06+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:12+08:00"
     },
     {
       "id": "fm-2027-research",
@@ -10077,7 +7398,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:46+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:56+08:00"
     },
     {
       "id": "fse-2028-research",
@@ -10113,7 +7434,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "icsme-art-2027-research-track",
@@ -10144,7 +7465,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icsme-bdt-2027-research-track",
@@ -10175,7 +7496,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icsme-ds-2027-research-track",
@@ -10206,7 +7527,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icsme-it-2027-research-track",
@@ -10237,7 +7558,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icsme-jf-2027-research-track",
@@ -10268,7 +7589,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icsme-nier-2027-research-track",
@@ -10299,7 +7620,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icsme-tdt-2027-research-track",
@@ -10330,7 +7651,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icsme-tut-2027-research-track",
@@ -10361,7 +7682,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "icst-2028-research",
@@ -10397,7 +7718,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "internetware-2027-research",
@@ -10433,38 +7754,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
-    },
-    {
-      "id": "klee-2026-research-track",
-      "slug": "klee",
-      "name": "KLEE 2026",
-      "full_name": "International KLEE Workshop on Symbolic Execution",
-      "category": "intl_conf",
-      "url": "https://srg.doc.ic.ac.uk/klee26/",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": null,
-      "full_deadline_raw": "['2026-04-24 23:59', '2026-07-10 23:59']",
-      "deadline_tbd": true,
-      "estimated_month": null,
-      "time_estimated": false,
-      "conference_date": "October 12 - October 16, 2026",
-      "place": "Munich, Germany",
-      "comment": "",
-      "source": "se-deadlines",
-      "default_subscribed": true,
-      "is_custom": false,
-      "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "msr-2028-research",
@@ -10499,7 +7789,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "msr-tt-2027-research-track",
@@ -10530,7 +7820,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "ind-mtsc-2027",
@@ -10565,7 +7855,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "oopsla-2027-research",
@@ -10600,7 +7890,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "ind-qecon-2027",
@@ -10635,41 +7925,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
-    },
-    {
-      "id": "qrs-2027-research",
-      "slug": "qrs",
-      "name": "QRS 2027",
-      "full_name": "IEEE International Conference on Software Quality, Reliability, and Security",
-      "category": "intl_conf",
-      "url": "https://qrs27.techconf.org/",
-      "sub_fields": [
-        "软件测试",
-        "软件工程"
-      ],
-      "rank": {
-        "ccf": "C"
-      },
-      "year": 2027,
-      "track": "Research Track",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": null,
-      "full_deadline_raw": null,
-      "deadline_tbd": true,
-      "estimated_month": "预计 2027年3~4月（参考往届）",
-      "time_estimated": false,
-      "conference_date": "2027年7月",
-      "place": "TBD",
-      "comment": "软件质量、可靠性与安全专门会议（CCF-C）",
-      "source": "preset",
-      "default_subscribed": false,
-      "is_custom": false,
-      "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "saner-2028-research",
@@ -10704,7 +7960,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "smew-2027-research-track",
@@ -10735,7 +7991,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:56+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "id": "ind-stareast-2027",
@@ -10769,7 +8025,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "ind-stareast-2027-2027",
@@ -10803,7 +8059,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:05:06+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:12+08:00"
     },
     {
       "id": "ind-starwest-2027-2027",
@@ -10837,7 +8093,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2026-12-31T15:05:06+08:00"
+      "last_checked_bjt": "2027-01-01T04:05:12+08:00"
     },
     {
       "id": "journal-tosem-rolling",
@@ -10873,7 +8129,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "journal-asej-rolling",
@@ -10909,7 +8165,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "journal-emse-rolling",
@@ -10944,7 +8200,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "journal-ieeesw-rolling",
@@ -10979,7 +8235,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "journal-tse-rolling",
@@ -11014,7 +8270,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "journal-ist-rolling",
@@ -11049,7 +8305,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "journal-jss-rolling",
@@ -11084,7 +8340,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "journal-sqj-rolling",
@@ -11119,7 +8375,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "journal-stvr-rolling",
@@ -11155,7 +8411,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "journal-cjc-rolling",
@@ -11190,7 +8446,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "journal-crad-rolling",
@@ -11225,7 +8481,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "id": "journal-jos-rolling",
@@ -11261,7 +8517,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2026-12-31T15:04:42+08:00"
+      "last_checked_bjt": "2027-01-01T04:04:53+08:00"
     }
   ]
 }

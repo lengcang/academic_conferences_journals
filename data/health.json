@@ -1,5 +1,5 @@
 {
-  "generated_at_bjt": "2026-12-31T15:04:42+08:00",
+  "generated_at_bjt": "2027-01-01T04:04:53+08:00",
   "sources": [
     {
       "source": "preset",
@@ -7,23 +7,23 @@
       "status": "ok",
       "count": 33,
       "message": "已加载 33 条预置精选条目",
-      "last_run_bjt": "2026-12-31T15:04:42+08:00"
+      "last_run_bjt": "2027-01-01T04:04:53+08:00"
     },
     {
       "source": "ccfddl",
       "label": "CCF-Deadlines (国际软工/测试会议)",
       "status": "ok",
-      "count": 91,
-      "message": "成功拉取 91 条会议周期（跳过/失败 11 个文件）",
-      "last_run_bjt": "2026-12-31T15:04:43+08:00"
+      "count": 38,
+      "message": "成功拉取 38 条会议周期（跳过/失败 11 个文件）",
+      "last_run_bjt": "2027-01-01T04:04:54+08:00"
     },
     {
       "source": "se-deadlines",
       "label": "SE-Deadlines (软工/测试多轨道 & Journal-First)",
       "status": "ok",
-      "count": 176,
-      "message": "成功拉取 176 条软工与测试轨道记录",
-      "last_run_bjt": "2026-12-31T15:04:55+08:00"
+      "count": 147,
+      "message": "成功拉取 147 条软工与测试轨道记录",
+      "last_run_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "source": "wikicfp",
@@ -31,7 +31,7 @@
       "status": "ok",
       "count": 55,
       "message": "成功解析 55 条 CFP（0 个分类拉取异常）",
-      "last_run_bjt": "2026-12-31T15:04:56+08:00"
+      "last_run_bjt": "2027-01-01T04:05:02+08:00"
     },
     {
       "source": "journals_publisher",
@@ -39,7 +39,7 @@
       "status": "ok",
       "count": 0,
       "message": "巡检 4/8 个出版商页，发现 0 个在征专刊（反爬/超时 4 个）",
-      "last_run_bjt": "2026-12-31T15:04:57+08:00"
+      "last_run_bjt": "2027-01-01T04:05:03+08:00"
     },
     {
       "source": "domestic_cn",
@@ -47,7 +47,7 @@
       "status": "ok",
       "count": 0,
       "message": "巡检 3/3 个国内站点，实时捕获 0 条征文（含预置名录兜底）",
-      "last_run_bjt": "2026-12-31T15:04:58+08:00"
+      "last_run_bjt": "2027-01-01T04:05:04+08:00"
     },
     {
       "source": "industry_testing",
@@ -55,15 +55,15 @@
       "status": "ok",
       "count": 4,
       "message": "成功拉取 4 条软件测试行业大会记录",
-      "last_run_bjt": "2026-12-31T15:05:06+08:00"
+      "last_run_bjt": "2027-01-01T04:05:12+08:00"
     },
     {
       "source": "researchr",
       "label": "conf.researchr.org (顶会官网直抓校验)",
       "status": "ok",
-      "count": 9,
-      "message": "核验 20 个 researchr 官网，成功解析 9 个",
-      "last_run_bjt": "2026-12-31T15:05:06+08:00"
+      "count": 16,
+      "message": "核验 20 个 researchr 官网，成功解析 16 个",
+      "last_run_bjt": "2027-01-01T04:05:12+08:00"
     },
     {
       "source": "custom_url",
@@ -71,7 +71,7 @@
       "status": "ok",
       "count": 0,
       "message": "共处理 0 条自定义网址（自动识别成功 0 条，待人工确认 0 条）",
-      "last_run_bjt": "2026-12-31T15:05:18+08:00"
+      "last_run_bjt": "2027-01-01T04:05:23+08:00"
     }
   ]
 }
