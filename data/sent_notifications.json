@@ -1249,6 +1249,22 @@
     "issre-2027-research": {
       "abstract_deadline_bjt": "2027-04-10T19:59:59+08:00",
       "full_deadline_bjt": "2027-04-17T19:59:59+08:00"
+    },
+    "wikicfp-191646": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-04T19:59:59+08:00"
+    },
+    "wikicfp-205028": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-05T19:59:59+08:00"
+    },
+    "wikicfp-202636": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-06T19:59:59+08:00"
+    },
+    "wikicfp-199933": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-06T19:59:59+08:00"
     }
   }
 }
