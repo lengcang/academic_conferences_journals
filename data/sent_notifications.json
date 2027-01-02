@@ -32,7 +32,12 @@
     "icst-2027-research|full|30d|2027-01-14T19:59:59+08:00": "2027-01-01T04:04:53+08:00",
     "fse-see-2027-research-track|full|30d|2027-01-30T19:59:00+08:00": "2027-01-01T04:04:53+08:00",
     "secdev-2027-research-track|full|30d|2027-01-30T19:59:00+08:00": "2027-01-01T04:04:53+08:00",
-    "icsme-ws-2027-research-track|full|30d|2027-01-31T19:59:00+08:00": "2027-01-02T04:15:42+08:00"
+    "icsme-ws-2027-research-track|full|30d|2027-01-31T19:59:00+08:00": "2027-01-02T04:15:42+08:00",
+    "issta-2027-research|abstract|7d|2027-01-09T19:59:59+08:00": "2027-01-03T02:39:46+08:00",
+    "esem-humanaise-seeait-2027-research-track|full|30d|2027-02-01T19:59:00+08:00": "2027-01-03T02:39:46+08:00",
+    "jss-saiads-2027-research-track|full|30d|2027-02-01T19:59:00+08:00": "2027-01-03T02:39:46+08:00",
+    "xp-ip-2027-research-track|full|30d|2027-02-01T19:59:00+08:00": "2027-01-03T02:39:46+08:00",
+    "xp-rpt-2027-research-track|full|30d|2027-02-01T19:59:00+08:00": "2027-01-03T02:39:46+08:00"
   },
   "deadline_snapshots": {
     "wikicfp-204229": {
@@ -1266,6 +1271,10 @@
     "wikicfp-199933": {
       "abstract_deadline_bjt": null,
       "full_deadline_bjt": "2027-01-06T19:59:59+08:00"
+    },
+    "wikicfp-191584": {
+      "abstract_deadline_bjt": null,
+      "full_deadline_bjt": "2027-01-10T19:59:59+08:00"
     }
   }
 }

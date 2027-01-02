@@ -1,39 +1,8 @@
 {
-  "generated_at_bjt": "2027-01-02T14:56:46+08:00",
+  "generated_at_bjt": "2027-01-03T02:39:46+08:00",
   "timezone": "Asia/Shanghai (UTC+8)",
   "total": 264,
   "venues": [
-    {
-      "id": "wikicfp-195293",
-      "slug": "iccae-ei-2027",
-      "name": "ICCAE--EI 2027",
-      "full_name": "2027 the 19th International Conference on Computer and Automation Engineering (ICCAE 2027)",
-      "category": "intl_conf",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195293&copyownerid=13881",
-      "sub_fields": [
-        "软件工程"
-      ],
-      "rank": {},
-      "year": 2027,
-      "track": "CFP",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2027-01-02T19:59:59+08:00",
-      "full_deadline_raw": "Jan 1, 2027 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": true,
-      "conference_date": "Mar 12, 2027 - Mar 14, 2027",
-      "place": "Melbourne, Australia",
-      "comment": "来自 WikiCFP 征稿聚合（建议点击官网核对精确时刻）",
-      "source": "wikicfp",
-      "default_subscribed": false,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
-    },
     {
       "id": "wikicfp-194120",
       "slug": "ijsea-2027",
@@ -65,7 +34,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "wikicfp-192578",
@@ -98,7 +67,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "wikicfp-192722",
@@ -129,7 +98,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-204283",
@@ -160,7 +129,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-195388",
@@ -191,7 +160,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "wikicfp-191586",
@@ -222,7 +191,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-200313",
@@ -253,7 +222,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-191991",
@@ -284,7 +253,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-191479",
@@ -315,7 +284,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "wikicfp-191646",
@@ -346,7 +315,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-191851",
@@ -377,7 +346,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-191359",
@@ -410,7 +379,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-194798",
@@ -443,7 +412,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-194152",
@@ -476,7 +445,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-191553",
@@ -507,7 +476,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "wikicfp-191990",
@@ -538,7 +507,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "wikicfp-191507",
@@ -569,7 +538,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "wikicfp-191688",
@@ -600,7 +569,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "wikicfp-191741",
@@ -631,7 +600,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-205028",
@@ -662,7 +631,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-202636",
@@ -693,7 +662,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-199933",
@@ -724,7 +693,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "issta-2027-research",
@@ -760,7 +729,39 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:57:09+08:00"
+      "last_checked_bjt": "2027-01-03T02:40:09+08:00"
+    },
+    {
+      "id": "wikicfp-191584",
+      "slug": "softfm-2027",
+      "name": "SOFTFM 2027",
+      "full_name": "6th International Conference on Software Engineering Advances and Formal Methods",
+      "category": "intl_conf",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191584&copyownerid=46167",
+      "sub_fields": [
+        "软件工程",
+        "程序分析与验证"
+      ],
+      "rank": {},
+      "year": 2027,
+      "track": "CFP",
+      "cycle": "",
+      "is_rolling": false,
+      "abstract_deadline_bjt": null,
+      "abstract_deadline_raw": null,
+      "full_deadline_bjt": "2027-01-10T19:59:59+08:00",
+      "full_deadline_raw": "Jan 9, 2027 (AoE)",
+      "deadline_tbd": false,
+      "estimated_month": null,
+      "time_estimated": true,
+      "conference_date": "Apr 24, 2027 - Apr 25, 2027",
+      "place": "Copenhagen, Denmark",
+      "comment": "来自 WikiCFP 征稿聚合（建议点击官网核对精确时刻）",
+      "source": "wikicfp",
+      "default_subscribed": false,
+      "is_custom": false,
+      "parse_status": "ok",
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "ist-isa-2027-research-track",
@@ -792,7 +793,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "seams-jf-2027-research-track",
@@ -823,7 +824,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "techdebt-jf-2027-research-track",
@@ -854,7 +855,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "ease-2027-research",
@@ -888,7 +889,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:57:09+08:00"
+      "last_checked_bjt": "2027-01-03T02:40:09+08:00"
     },
     {
       "id": "ease-2027-research-track",
@@ -919,7 +920,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:57:09+08:00"
+      "last_checked_bjt": "2027-01-03T02:40:09+08:00"
     },
     {
       "id": "icpc-jf-2027-research-track",
@@ -950,7 +951,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "ease-rp-2027-research-track",
@@ -981,7 +982,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "techdebt-it-2027-research-track",
@@ -1012,7 +1013,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "fse-ip-2027-research-track",
@@ -1043,7 +1044,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "fse-2027-research",
@@ -1079,7 +1080,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:57:09+08:00"
+      "last_checked_bjt": "2027-01-03T02:40:09+08:00"
     },
     {
       "id": "wikicfp-191552",
@@ -1110,7 +1111,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "wikicfp-195227",
@@ -1141,7 +1142,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "fse-td-2027-research-track",
@@ -1172,7 +1173,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "chase-ds-2027-research-track",
@@ -1203,7 +1204,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icst-2027-research",
@@ -1240,7 +1241,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:57:09+08:00"
+      "last_checked_bjt": "2027-01-03T02:40:09+08:00"
     },
     {
       "id": "fse-see-2027-research-track",
@@ -1271,7 +1272,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "secdev-2027-research-track",
@@ -1302,7 +1303,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icsme-ws-2027-research-track",
@@ -1333,7 +1334,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "esem-humanaise-seeait-2027-research-track",
@@ -1364,7 +1365,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "jss-saiads-2027-research-track",
@@ -1395,7 +1396,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "xp-ip-2027-research-track",
@@ -1426,7 +1427,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "xp-rpt-2027-research-track",
@@ -1457,7 +1458,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "compsac-2027-research",
@@ -1491,7 +1492,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:49+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:48+08:00"
     },
     {
       "id": "wikicfp-205097",
@@ -1523,7 +1524,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "hotos-2027-research",
@@ -1557,7 +1558,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:50+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:50+08:00"
     },
     {
       "id": "aee-2027-research-track",
@@ -1589,7 +1590,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "aiops-2027-research-track",
@@ -1620,7 +1621,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "aoci-2027-research-track",
@@ -1654,7 +1655,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "comgovai-2027-research-track",
@@ -1685,7 +1686,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "dise-2027-research-track",
@@ -1716,7 +1717,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "dse-2027-research-track",
@@ -1747,7 +1748,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "equals-2027-research-track",
@@ -1779,7 +1780,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "fase4games-2027-research-track",
@@ -1810,7 +1811,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "humanaise-2027-research-track",
@@ -1842,7 +1843,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "jaws-2027-research-track",
@@ -1873,7 +1874,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "linkeeos-2027-research-track",
@@ -1905,7 +1906,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "nextgen-spm-2027-research-track",
@@ -1937,7 +1938,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "rise-2027-research-track",
@@ -1969,7 +1970,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "rust-2027-research-track",
@@ -2002,7 +2003,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "seas-2027-research-track",
@@ -2034,7 +2035,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "ecoop-2027-research-c2",
@@ -2068,7 +2069,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:49+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:49+08:00"
     },
     {
       "id": "fse-ivr-2027-research-track",
@@ -2099,7 +2100,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icsme-2027-research-track",
@@ -2134,7 +2135,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icsme-2027-research",
@@ -2169,7 +2170,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:57:09+08:00"
+      "last_checked_bjt": "2027-01-03T02:40:09+08:00"
     },
     {
       "id": "fse-jf-2027-research-track",
@@ -2200,7 +2201,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icfp-2027-research",
@@ -2234,7 +2235,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:51+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:50+08:00"
     },
     {
       "id": "aiware-2027-research-track",
@@ -2265,7 +2266,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "csee-t-2027-research-track",
@@ -2296,7 +2297,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "fse-pos-2027-research-track",
@@ -2327,7 +2328,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "secdev-pra-2027-research-track",
@@ -2358,7 +2359,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "esem-secute-2027-research-track",
@@ -2390,7 +2391,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "ease-ip-2027-research-track",
@@ -2421,7 +2422,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "ease-rpt-2027-research-track",
@@ -2452,7 +2453,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "ease-sper-2027-research-track",
@@ -2483,7 +2484,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "ease-tut-2027-research-track",
@@ -2514,7 +2515,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "esem-prompt-se-2027-research-track",
@@ -2545,7 +2546,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "re-rp-2027-research-track",
@@ -2576,7 +2577,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icws-2027-research",
@@ -2610,7 +2611,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:52+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:51+08:00"
     },
     {
       "id": "ase-2027-research-track",
@@ -2646,7 +2647,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "ase-2027-research",
@@ -2682,7 +2683,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:57:09+08:00"
+      "last_checked_bjt": "2027-01-03T02:40:09+08:00"
     },
     {
       "id": "ease-jf-2027-journal-first",
@@ -2713,7 +2714,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "ease-ds-2027-research-track",
@@ -2744,7 +2745,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "models-2027-research",
@@ -2778,7 +2779,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:57:09+08:00"
+      "last_checked_bjt": "2027-01-03T02:40:09+08:00"
     },
     {
       "id": "re-2027-research",
@@ -2812,7 +2813,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:57:09+08:00"
+      "last_checked_bjt": "2027-01-03T02:40:09+08:00"
     },
     {
       "id": "ease-aid-2027-research-track",
@@ -2843,7 +2844,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "ease-pv-2027-research-track",
@@ -2874,7 +2875,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:57:09+08:00"
+      "last_checked_bjt": "2027-01-03T02:40:09+08:00"
     },
     {
       "id": "re-iip-2027-research-track",
@@ -2905,7 +2906,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "re-next-2027-research-track",
@@ -2936,7 +2937,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "ist-agentic-arch-2027-research-track",
@@ -2968,7 +2969,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "fse-comp-2027-research-track",
@@ -2999,7 +3000,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "qrs-2027-research",
@@ -3034,7 +3035,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:54+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:53+08:00"
     },
     {
       "id": "oopsla-2027-research-c2",
@@ -3069,7 +3070,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:53+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:52+08:00"
     },
     {
       "id": "issre-2027-research",
@@ -3104,7 +3105,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:57:09+08:00"
+      "last_checked_bjt": "2027-01-03T02:40:09+08:00"
     },
     {
       "id": "re-jf-2027-journal-first",
@@ -3135,7 +3136,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "re-tut-2027-research-track",
@@ -3166,7 +3167,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "secdev-pos-2027-research-track",
@@ -3197,7 +3198,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icsme-rrt-2027-research-track",
@@ -3228,7 +3229,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "middleware-2027-research-c2",
@@ -3262,7 +3263,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:53+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:52+08:00"
     },
     {
       "id": "icsme-pos-2027-research-track",
@@ -3293,7 +3294,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "jss-rtase-2027-research-track",
@@ -3324,7 +3325,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "re-ds-2027-research-track",
@@ -3355,7 +3356,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "re-ptd-2027-research-track",
@@ -3386,7 +3387,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "re-art-2027-research-track",
@@ -3417,7 +3418,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "re-odi-2027-research-track",
@@ -3448,7 +3449,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "wikicfp-204444",
@@ -3479,7 +3480,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icse-2028-research-track",
@@ -3515,7 +3516,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "issre-jf-2027-journal-first",
@@ -3547,7 +3548,38 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
+    },
+    {
+      "id": "wikicfp-195293",
+      "slug": "iccae-ei-2027",
+      "name": "ICCAE--EI 2027",
+      "full_name": "2027 the 19th International Conference on Computer and Automation Engineering (ICCAE 2027)",
+      "category": "intl_conf",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195293&copyownerid=13881",
+      "sub_fields": [
+        "软件工程"
+      ],
+      "rank": {},
+      "year": 2027,
+      "track": "CFP",
+      "cycle": "",
+      "is_rolling": false,
+      "abstract_deadline_bjt": null,
+      "abstract_deadline_raw": null,
+      "full_deadline_bjt": "2027-01-02T19:59:59+08:00",
+      "full_deadline_raw": "Jan 1, 2027 (AoE)",
+      "deadline_tbd": false,
+      "estimated_month": null,
+      "time_estimated": true,
+      "conference_date": "Mar 12, 2027 - Mar 14, 2027",
+      "place": "Melbourne, Australia",
+      "comment": "来自 WikiCFP 征稿聚合（建议点击官网核对精确时刻）",
+      "source": "wikicfp",
+      "default_subscribed": false,
+      "is_custom": false,
+      "parse_status": "ok",
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "msr-mc-2027-research-track",
@@ -3578,7 +3610,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "msr-it-2027-research-track",
@@ -3609,7 +3641,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "ispass-2027-research",
@@ -3643,7 +3675,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:52+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:51+08:00"
     },
     {
       "id": "saner-jft-2027-research-track",
@@ -3674,7 +3706,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "seams-at-2027-research-track",
@@ -3705,7 +3737,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "cc-2027-research",
@@ -3739,7 +3771,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:57:09+08:00"
+      "last_checked_bjt": "2027-01-03T02:40:09+08:00"
     },
     {
       "id": "osdi-2027-research",
@@ -3773,7 +3805,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:53+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:53+08:00"
     },
     {
       "id": "middleware-2027-research-c1",
@@ -3807,7 +3839,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:53+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:52+08:00"
     },
     {
       "id": "q-se-2027-research-track",
@@ -3838,7 +3870,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icpc-era-2027-research-track",
@@ -3869,7 +3901,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "iwsib-2027-research-track",
@@ -3900,7 +3932,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "ecoop-2027-research-c1",
@@ -3934,7 +3966,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:49+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:49+08:00"
     },
     {
       "id": "icpc-rene-2027-research-track",
@@ -3965,7 +3997,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "forge-db-2027-research-track",
@@ -3997,7 +4029,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icse-ds-2027-research-track",
@@ -4028,7 +4060,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "agent-2027-research-track",
@@ -4059,7 +4091,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "aiperf-2027-research-track",
@@ -4091,7 +4123,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "amplify-2027-research-track",
@@ -4122,7 +4154,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "case2space-2027-research-track",
@@ -4153,7 +4185,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "chainsec-2027-research-track",
@@ -4184,7 +4216,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "dtwise-2027-research-track",
@@ -4215,7 +4247,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "designing-2027-research-track",
@@ -4246,7 +4278,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "encycris-2027-research-track",
@@ -4277,7 +4309,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "greens-2027-research-track",
@@ -4308,7 +4340,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "hugs-2027-research-track",
@@ -4339,7 +4371,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icse-ict-2027-research-track",
@@ -4370,7 +4402,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icse-src-2027-research-track",
@@ -4401,7 +4433,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "ide-2027-research-track",
@@ -4432,7 +4464,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "llm4code-2027-research-track",
@@ -4463,7 +4495,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "mo2re-2027-research-track",
@@ -4494,7 +4526,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "msr-rr-2027-research-track",
@@ -4525,7 +4557,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "nlbse-2027-research-track",
@@ -4556,7 +4588,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "raise-2027-research-track",
@@ -4587,7 +4619,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "recode-2027-research-track",
@@ -4618,7 +4650,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "serp4iot-2027-research-track",
@@ -4649,7 +4681,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "sers-2027-research-track",
@@ -4680,7 +4712,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "sesos-2027-research-track",
@@ -4711,7 +4743,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "swebok-2027-research-track",
@@ -4742,7 +4774,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "trustedsoftwair-2027-research-track",
@@ -4773,7 +4805,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "uise-2027-research-track",
@@ -4804,7 +4836,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "wsese-2027-research-track",
@@ -4835,7 +4867,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "pldi-2027-research",
@@ -4869,7 +4901,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:53+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:53+08:00"
     },
     {
       "id": "refsq-rt-2027-research-track",
@@ -4901,7 +4933,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "msr-dt-2027-research-track",
@@ -4932,7 +4964,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "agentverify-2027-research-track",
@@ -4965,7 +4997,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "cain-it-2027-research-track",
@@ -4996,7 +5028,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "formalise-2027-research-track",
@@ -5027,7 +5059,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "saner-rr-2027-research-track",
@@ -5058,7 +5090,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "refsq-2027-research",
@@ -5093,7 +5125,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:54+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:53+08:00"
     },
     {
       "id": "caise-2027-research",
@@ -5127,7 +5159,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:49+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:48+08:00"
     },
     {
       "id": "wikicfp-203938",
@@ -5160,7 +5192,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "wikicfp-199950",
@@ -5192,7 +5224,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "ast-2027-research-track",
@@ -5227,7 +5259,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "cain-2027-research-track",
@@ -5258,7 +5290,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "forge-2027-research-track",
@@ -5290,7 +5322,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icse-jf-2027-journal-first",
@@ -5321,7 +5353,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icpc-2027-research-track",
@@ -5355,7 +5387,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "techdebt-2027-research-track",
@@ -5386,7 +5418,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icse-chase-2027-research",
@@ -5420,7 +5452,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:51+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:51+08:00"
     },
     {
       "id": "icse-seip-2027-research-track",
@@ -5451,7 +5483,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:57:09+08:00"
+      "last_checked_bjt": "2027-01-03T02:40:09+08:00"
     },
     {
       "id": "pepm-2027-research",
@@ -5484,7 +5516,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:53+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:53+08:00"
     },
     {
       "id": "chase-2027-research-track",
@@ -5515,7 +5547,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icse-nier-2027-research-track",
@@ -5546,7 +5578,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icse-seet-2027-research-track",
@@ -5577,7 +5609,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icse-seis-2027-research-track",
@@ -5608,7 +5640,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icse-t-tb-2027-research-track",
@@ -5639,7 +5671,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icse-tdt-2027-research-track",
@@ -5670,7 +5702,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "saner-era-2027-research-track",
@@ -5701,7 +5733,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "saner-it-2027-research-track",
@@ -5732,7 +5764,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "saner-rene-2027-research-track",
@@ -5763,7 +5795,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "saner-sp-pt-2027-research-track",
@@ -5794,7 +5826,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "saner-tdt-2027-research-track",
@@ -5825,7 +5857,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "seams-2027-research-track",
@@ -5856,7 +5888,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "msr-2027-research-track",
@@ -5891,7 +5923,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "etaps-2027-research-c2",
@@ -5925,7 +5957,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:50+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:49+08:00"
     },
     {
       "id": "oopsla-2027-research-c1",
@@ -5960,7 +5992,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:53+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:52+08:00"
     },
     {
       "id": "vmcai-2027-research-c1",
@@ -5995,7 +6027,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:57:09+08:00"
+      "last_checked_bjt": "2027-01-03T02:40:09+08:00"
     },
     {
       "id": "vmcai-2027-research-c2",
@@ -6030,7 +6062,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:55+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "saner-2027-research-track",
@@ -6065,7 +6097,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "saner-2027-research",
@@ -6100,7 +6132,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:57:09+08:00"
+      "last_checked_bjt": "2027-01-03T02:40:09+08:00"
     },
     {
       "id": "wikicfp-202523",
@@ -6132,7 +6164,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "popl-2027-research",
@@ -6166,7 +6198,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:54+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:53+08:00"
     },
     {
       "id": "icse-2027-research",
@@ -6202,7 +6234,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:57:09+08:00"
+      "last_checked_bjt": "2027-01-03T02:40:09+08:00"
     },
     {
       "id": "etaps-2027-research-c1",
@@ -6236,7 +6268,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:50+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:49+08:00"
     },
     {
       "id": "wikicfp-192734",
@@ -6267,7 +6299,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "wikicfp-192407",
@@ -6301,7 +6333,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "wikicfp-191211",
@@ -6334,7 +6366,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "wikicfp-189493",
@@ -6366,39 +6398,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
-    },
-    {
-      "id": "wikicfp-188789",
-      "slug": "ast-2026",
-      "name": "AST 2026",
-      "full_name": "7th ACM/IEEE International Conference on Automation of Software Test",
-      "category": "intl_conf",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=188789&copyownerid=52988",
-      "sub_fields": [
-        "软件工程",
-        "软件测试"
-      ],
-      "rank": {},
-      "year": 2026,
-      "track": "CFP",
-      "cycle": "",
-      "is_rolling": false,
-      "abstract_deadline_bjt": null,
-      "abstract_deadline_raw": null,
-      "full_deadline_bjt": "2025-10-27T19:59:59+08:00",
-      "full_deadline_raw": "Oct 26, 2025 (AoE)",
-      "deadline_tbd": false,
-      "estimated_month": null,
-      "time_estimated": true,
-      "conference_date": "Apr 12, 2026 - Apr 18, 2026",
-      "place": "Rio de Janeiro, Brazil",
-      "comment": "来自 WikiCFP 征稿聚合（建议点击官网核对精确时刻）",
-      "source": "wikicfp",
-      "default_subscribed": false,
-      "is_custom": false,
-      "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "wikicfp-185481",
@@ -6430,7 +6430,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-180862",
@@ -6461,7 +6461,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-178851",
@@ -6493,7 +6493,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-170620",
@@ -6525,7 +6525,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-170618",
@@ -6557,7 +6557,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-170737",
@@ -6589,7 +6589,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-153594",
@@ -6621,7 +6621,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-154332",
@@ -6652,7 +6652,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-155660",
@@ -6683,7 +6683,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-122564",
@@ -6715,7 +6715,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-123642",
@@ -6747,7 +6747,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-100012",
@@ -6778,7 +6778,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-88589",
@@ -6809,7 +6809,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-89743",
@@ -6840,7 +6840,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-77999",
@@ -6871,7 +6871,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-74486",
@@ -6902,7 +6902,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-72580",
@@ -6934,7 +6934,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-59431",
@@ -6966,7 +6966,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-61552",
@@ -6998,7 +6998,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "wikicfp-56675",
@@ -7030,7 +7030,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:57+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:58+08:00"
     },
     {
       "id": "aiware-axvt-2027-research-track",
@@ -7061,7 +7061,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "aiware-bdt-2027-research-track",
@@ -7092,7 +7092,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "aiware-idt-2027-research-track",
@@ -7123,7 +7123,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "apsec-2027-research",
@@ -7157,7 +7157,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "ind-agile-testing-days-2027-2027",
@@ -7191,7 +7191,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:57:09+08:00"
+      "last_checked_bjt": "2027-01-03T02:40:09+08:00"
     },
     {
       "id": "cav-2027-research",
@@ -7226,7 +7226,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "chinasoft-2027-main",
@@ -7261,7 +7261,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "esem-2027-research",
@@ -7296,7 +7296,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "ind-eurostar-2027",
@@ -7330,7 +7330,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "ind-eurostar-2027-software-testing-conference-2027",
@@ -7364,7 +7364,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:57:09+08:00"
+      "last_checked_bjt": "2027-01-03T02:40:09+08:00"
     },
     {
       "id": "fm-2027-research",
@@ -7398,7 +7398,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:50+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:49+08:00"
     },
     {
       "id": "fse-2028-research",
@@ -7434,7 +7434,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "icsme-art-2027-research-track",
@@ -7465,7 +7465,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icsme-bdt-2027-research-track",
@@ -7496,7 +7496,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icsme-ds-2027-research-track",
@@ -7527,7 +7527,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icsme-it-2027-research-track",
@@ -7558,7 +7558,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icsme-jf-2027-research-track",
@@ -7589,7 +7589,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icsme-nier-2027-research-track",
@@ -7620,7 +7620,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icsme-tdt-2027-research-track",
@@ -7651,7 +7651,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icsme-tut-2027-research-track",
@@ -7682,7 +7682,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "icst-2028-research",
@@ -7718,7 +7718,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "internetware-2027-research",
@@ -7754,7 +7754,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "msr-2028-research",
@@ -7789,7 +7789,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "msr-tt-2027-research-track",
@@ -7820,7 +7820,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "ind-mtsc-2027",
@@ -7855,7 +7855,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "oopsla-2027-research",
@@ -7890,7 +7890,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "ind-qecon-2027",
@@ -7925,7 +7925,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "saner-2028-research",
@@ -7960,7 +7960,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "smew-2027-research-track",
@@ -7991,7 +7991,7 @@
       "default_subscribed": true,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:56+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:55+08:00"
     },
     {
       "id": "ind-stareast-2027",
@@ -8025,7 +8025,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "ind-stareast-2027-2027",
@@ -8059,7 +8059,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:57:09+08:00"
+      "last_checked_bjt": "2027-01-03T02:40:09+08:00"
     },
     {
       "id": "ind-starwest-2027-2027",
@@ -8093,7 +8093,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "estimated",
-      "last_checked_bjt": "2027-01-02T14:57:09+08:00"
+      "last_checked_bjt": "2027-01-03T02:40:09+08:00"
     },
     {
       "id": "journal-tosem-rolling",
@@ -8129,7 +8129,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "journal-asej-rolling",
@@ -8165,7 +8165,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "journal-emse-rolling",
@@ -8200,7 +8200,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "journal-ieeesw-rolling",
@@ -8235,7 +8235,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "journal-tse-rolling",
@@ -8270,7 +8270,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "journal-ist-rolling",
@@ -8305,7 +8305,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "journal-jss-rolling",
@@ -8340,7 +8340,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "journal-sqj-rolling",
@@ -8375,7 +8375,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "journal-stvr-rolling",
@@ -8411,7 +8411,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "journal-cjc-rolling",
@@ -8446,7 +8446,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "journal-crad-rolling",
@@ -8481,7 +8481,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     },
     {
       "id": "journal-jos-rolling",
@@ -8517,7 +8517,7 @@
       "default_subscribed": false,
       "is_custom": false,
       "parse_status": "ok",
-      "last_checked_bjt": "2027-01-02T14:56:46+08:00"
+      "last_checked_bjt": "2027-01-03T02:39:46+08:00"
     }
   ]
 }
